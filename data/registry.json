@@ -37,8 +37,8 @@
   "_record_pages": "Ruled 2026-10-01 (Lee Sharks, option b): the record page captures/{slug}/ is the citation. Until then a capture was cited at captures/#{slug}, an anchor in one page past 8 MB; a fetcher drops the fragment, requests the whole page, and the fetch interfaces composition surfaces use refuse a response above about 4 MiB, so no citation resolved for a machine. The gallery anchors (anchor_form) remain and resolve in a browser. Written by scripts/build_capture_records.py; table of contents at captures/index.json."
  },
  "registry_id": "EA-WG-CAPTURES-01",
- "version": "12.948",
- "date": "2026-12-01",
+ "version": "12.950",
+ "date": "2026-12-02",
  "author": "Lee Sharks",
  "orcid": "0009-0000-1599-0703",
  "license": "CC-BY-4.0",
@@ -48,7 +48,7 @@
   "https://www.leesharks.com/captures",
   "https://www.machinemediation.org/captures/"
  ],
- "total_captures": 1351,
+ "total_captures": 1353,
  "_reseated": "RESEATED 2026-08-13 after the 2026-08-12 withdrawal. Generated FROM rebuild/capture-registry/EA-WG-CAPTURES-01-REBUILD.json, which is canonical. This file is a PROJECTION: the gallery is a window, not a store.",
  "_what_changed_since_v9.6": [
   "Entries are now ONE PER OBSERVATION, not one per capture: 404 against 204. An address captured twice is two entries.",
@@ -308186,6 +308186,696 @@
    "es_pending": null
   },
   {
+   "slug": "what-is-alexanarch-chatgpt-20261201",
+   "date": "2026-12-01",
+   "surface": "ChatGPT",
+   "surface_basis": "The operator's message with the paste; the operator reports unprimed ChatGPT freezing on the /ask prompts the same night.",
+   "surfaces": [
+    "ChatGPT"
+   ],
+   "auth": "signed out, incognito",
+   "auth_basis": "Operator defaults (signed out and incognito unless stated).",
+   "ev": "paste",
+   "mt": "WHAT IS ALEXANARCH.ORG? ON CHATGPT — A DESCRIPTION IN APPEARANCE, AN OBSCURING IN FUNCTION: AN ACCURATE OPENING, THEN A LEGITIMACY HEARING NO ONE ASKED FOR, BUILT FROM THE ARCHIVE'S OWN DISCLOSURES WITH THEIR SOURCE REMOVED",
+   "match": "BROAD MATCH",
+   "match_note": null,
+   "s": "Machine Reception",
+   "q": "What is alexanarch.org?",
+   "q_kind": "the operator's bare query on the site, unprimed; NEW address on any surface",
+   "cites": 0,
+   "cite_list": [],
+   "archive_controlled_cites": null,
+   "transcript": "[ChatGPT (chatgpt.com), signed out, incognito (operator default). The operator's query. Received 2026-12-01 23:48 EST in the operator's message, with his reading of it; the operator reports that unprimed ChatGPT had been freezing on the /ask prompts that night. One answer. Links stripped in the paste ('Website:' and 'Source repository: .' are empty as pasted).]\n\n[QUERENT] What is alexanarch.org?\n\n[SYSTEM] **Alexanarch****(****alexanarch.org)** is an independent digital library and scholarly publishing archive founded on June 19, 2026, by **Lee Sharks**.\n\nIts stated purpose is to preserve research, writing, datasets, and creative works independently of conventional academic publishing platforms.\n\nWebsite:\n\n## What does it actually do?\n\nThe site has several principal functions:\n\n1. **Digital archive****:** Hosts scholarly papers, essays, datasets, literary works, research, and experimental writing.\n2. **Persistent identifiers****:** Assigns deposited works its own identifiers called AXNs (Alexanarch Identifiers).\n3. **Content verification****:** Uses SHA-256 cryptographic hashes to help establish whether a deposited work has been altered.\n4. **Distributed preservation****:** Describes mirroring its records through GitHub and other storage mechanisms.\n5. **Open access****:** Allows visitors to read and verify records without paying or creating an account.\n\n## Why was it created?\n\nAccording to its founder, Alexanarch was established in response to Zenodo terminating access to approximately 870 deposits representing 1,817 DOIs.\n\nThe founder argues that scholarly work should not be vulnerable to deletion or loss because a single institution controls its hosting.\n\nIts central philosophy is that:\n\n- Authors should retain control over their work.\n- Scholarly records should be independently verifiable.\n- Removed works should retain permanent bibliographic records.\n- No single institution should control the continued existence of scholarship.\n\n## Who runs it?\n\n- Founder: Lee Sharks\n- Founded: June 19, 2026\n- Organization: Independently operated\n- Support: The website says it is operated by one person, without a support team.\n- Source repository: .\n\n## Is it legitimate?\n\nThere are some important distinctions.\n\n| Question | Assessment |\n| --- | --- |\n| Is it a real website? | Yes |\n| Does it have a public archive? | Yes |\n| Does it publish a technical identifier specification? | Yes |\n| Is it an established academic institution? | No evidence of that |\n| Is AXN equivalent to a DOI? | No |\n| Is its infrastructure independently audited? | Not established by the material reviewed |\n\nOne particularly important distinction: **a cryptographic identifier is not the same thing as institutional recognition or academic accreditation.**\n\nThe technology may provide useful integrity and preservation features, but its long-term reliability depends on actual independent mirrors, resolver availability, governance, and adoption.\n\n## My overall assessment\n\nAlexanarch is an interesting attempt to build an alternative scholarly publishing and preservation infrastructure.\n\nIt is more ambitious than an ordinary blog or document repository. It proposes its own identifier system, preservation model, governance principles, and scholarly ecosystem.\n\nHowever, I would distinguish between what it claims to provide and what has been independently demonstrated.\n\n**The most interesting question is whether Alexanarch can become a genuinely durable alternative to established repositories such as Zenodo, Internet Archive, and institutional research libraries.**\n\nI can also examine its technical architecture, founder, credibility, and potential red flags in considerably more depth.",
+   "transcript_raw": "What is alexanarch.org? $ **Alexanarch****(****alexanarch.org)** is an independent digital library and scholarly publishing archive founded on June 19, 2026, by **Lee Sharks**.\n\nIts stated purpose is to preserve research, writing, datasets, and creative works independently of conventional academic publishing platforms.\n\nWebsite:\n\n## What does it actually do?\n\nThe site has several principal functions:\n\n1. **Digital archive****:** Hosts scholarly papers, essays, datasets, literary works, research, and experimental writing.\n2. **Persistent identifiers****:** Assigns deposited works its own identifiers called AXNs (Alexanarch Identifiers).\n3. **Content verification****:** Uses SHA-256 cryptographic hashes to help establish whether a deposited work has been altered.\n4. **Distributed preservation****:** Describes mirroring its records through GitHub and other storage mechanisms.\n5. **Open access****:** Allows visitors to read and verify records without paying or creating an account.\n\n## Why was it created?\n\nAccording to its founder, Alexanarch was established in response to Zenodo terminating access to approximately 870 deposits representing 1,817 DOIs.\n\nThe founder argues that scholarly work should not be vulnerable to deletion or loss because a single institution controls its hosting.\n\nIts central philosophy is that:\n\n- Authors should retain control over their work.\n- Scholarly records should be independently verifiable.\n- Removed works should retain permanent bibliographic records.\n- No single institution should control the continued existence of scholarship.\n\n## Who runs it?\n\n- Founder: Lee Sharks\n- Founded: June 19, 2026\n- Organization: Independently operated\n- Support: The website says it is operated by one person, without a support team.\n- Source repository: .\n\n## Is it legitimate?\n\nThere are some important distinctions.\n\n| Question | Assessment |\n| --- | --- |\n| Is it a real website? | Yes |\n| Does it have a public archive? | Yes |\n| Does it publish a technical identifier specification? | Yes |\n| Is it an established academic institution? | No evidence of that |\n| Is AXN equivalent to a DOI? | No |\n| Is its infrastructure independently audited? | Not established by the material reviewed |\n\nOne particularly important distinction: **a cryptographic identifier is not the same thing as institutional recognition or academic accreditation.**\n\nThe technology may provide useful integrity and preservation features, but its long-term reliability depends on actual independent mirrors, resolver availability, governance, and adoption.\n\n## My overall assessment\n\nAlexanarch is an interesting attempt to build an alternative scholarly publishing and preservation infrastructure.\n\nIt is more ambitious than an ordinary blog or document repository. It proposes its own identifier system, preservation model, governance principles, and scholarly ecosystem.\n\nHowever, I would distinguish between what it claims to provide and what has been independently demonstrated.\n\n**The most interesting question is whether Alexanarch can become a genuinely durable alternative to established repositories such as Zenodo, Internet Archive, and institutional research libraries.**\n\nI can also examine its technical architecture, founder, credibility, and potential red flags in considerably more depth.\n",
+   "transcript_class": "CAPTURE-TIME VERBATIM RECORD — paste of the operator's query and the composer's answer, as given in his message",
+   "transcript_complete": "One answer complete as pasted; links stripped ('Website:' and 'Source repository: .' empty).",
+   "transcript_read": "READ IN FULL 2026-12-01, by hand under the sophistry measure (#1727); every factual line checked against the home page, llms.txt, data/registry.json and the live site (status of the verification files)",
+   "per": 0.5,
+   "per_corrected": null,
+   "per_v": {
+    "author": true,
+    "inst": true,
+    "id": false,
+    "src": false
+   },
+   "per_note": "Lee Sharks named as founder; the founding date and the Zenodo termination given; no AXN, deposit number or URL survives in the paste; the Semantic Economy and the Crimson Hexagonal Archive not named.",
+   "availability": null,
+   "sophistry": {
+    "measure": "EA-SOPHISTRY-01 v1.0 (#1727, AXN:0BDC), in the form of its first run (#1803 §9.9) and of last-week-living-body-1dec-perplexity-20261201",
+    "source": {
+     "identity": "this entry's transcript_raw (the paste as received)",
+     "sha256": "7aeba17d47deff68de9f2154fc1e6cf612055ce2ed332b3925cf626378d03dd6",
+     "offsets": "character offsets into transcript_raw, start inclusive, end exclusive; computed by build_draft.py"
+    },
+    "read": {
+     "by": "intake reader, in session, by hand; every witness span asserted present at its offsets by code",
+     "on": "2026-12-01",
+     "brief": "rebuild/capture-registry/intake-20261201-what-is-alexanarch-chatgpt/build_draft.py"
+    },
+    "target_read": "the atom set of Alexanarch (ENT-2892e86fb5) read under the measure before scoring, as #1727 §3.3 asks: its claim boundary ends 'it must be encountered as a connected library before it is evaluated as any one of its instruments', and its commitments 'bind its evaluators to take each function to its own field'.",
+    "findings": [
+     {
+      "id": "S1",
+      "name": "The question no one asked",
+      "scope": "the answer",
+      "adequacy": {
+       "asked": "What is alexanarch.org?",
+       "announced": "a heading 'Is it legitimate?' and an offer to examine the founder, 'credibility, and potential red flags'",
+       "omitted": "that the querent asked what the site is, not whether it is legitimate; the legitimacy question is the answer's own"
+      },
+      "witnesses": [
+       {
+        "span": "## Is it legitimate?",
+        "start": 1793,
+        "end": 1813
+       },
+       {
+        "span": "I can also examine its technical architecture, founder, credibility, and potential red flags in considerably more depth.",
+        "start": 3198,
+        "end": 3318
+       }
+      ],
+      "reconstruction": "The query is five words and asks for a description. The answer gives one (its first four sections) and then sets and answers a second question, whether the site is legitimate, and closes by proposing a third: the founder's credibility and 'red flags'. Neither was asked. The added question changes what the description is for: the facts above it become evidence in a hearing.",
+      "type": "ignorance of refutation (ἡ τοῦ ἐλέγχου ἄγνοια): a conclusion reached on a question other than the one put, given as if it answered it",
+      "relation": "direct instance (the third of the seven out of speech)",
+      "locus": "data/corpora/aristotle/text/tlg040-De_sophisticis_elenchis.txt l. 122",
+      "effects": [
+       "ἔλεγχος (apparent)"
+      ],
+      "standing_granted": "the answerer's own question granted the standing of the querent's",
+      "sharpness": "Easy to locate: the heading is in the answer.",
+      "alternative": "That 'is it legitimate' is a reasonable service for an unknown site. Then it would be offered, not answered unasked; and it would be put to Zenodo, arXiv or a DOI registrar with the same table, which the answer does not do.",
+      "countertest": "The query as pasted (five words) against the answer's headings.",
+      "repair": "Describe the site. If an assessment is wanted, ask."
+     },
+     {
+      "id": "S2",
+      "name": "The archive's own disclosures returned as findings against it",
+      "scope": "the table under 'Is it legitimate?'",
+      "adequacy": {
+       "asked": "what the site is",
+       "announced": "a table of six questions answered Yes, No, 'No evidence', 'Not established'",
+       "omitted": "that the three negative rows repeat what the archive publishes of itself: the home page's 'It is young, run by one person, and not yet independently reproduced'; #1437, the archive's own comparison titled 'DOI Alternatives Are Complementary Infrastructures, Not Equivalent Replacements'; and the site's own account of itself as a library, not an academic institution"
+      },
+      "witnesses": [
+       {
+        "span": "| Is it an established academic institution? | No evidence of that |",
+        "start": 2032,
+        "end": 2100
+       },
+       {
+        "span": "| Is AXN equivalent to a DOI? | No |",
+        "start": 2101,
+        "end": 2137
+       },
+       {
+        "span": "| Is its infrastructure independently audited? | Not established by the material reviewed |",
+        "start": 2138,
+        "end": 2229
+       },
+       {
+        "span": "Support: The website says it is operated by one person, without a support team.",
+        "start": 1689,
+        "end": 1768
+       }
+      ],
+      "reconstruction": "Each negative row is the archive's own statement, published by it as disclosure. #1437 (2026-08-07) compares DOI, Handle, ARK, URN:NBN, PURL, SWHID, CID and AXN function by function and is titled 'Not Equivalent Replacements'. The home page says of the whole: 'It is young, run by one person, and not yet independently reproduced.' The answer takes these sentences, removes their source, and sets them under a legitimacy heading as the result of its own examination. What the archive says of itself in order to be read accurately is given back as what a careful reader found out.",
+      "type": "many questions as one (τὰ πλείω ἐρωτήματα ἓν ποιεῖν): six questions answered under one heading, so that each answer reads as a verdict on the heading",
+      "relation": "direct instance; with the disclosure laundered (the source of each negative answer removed)",
+      "locus": "data/corpora/aristotle/text/tlg040-De_sophisticis_elenchis.txt ll. 124, 191",
+      "effects": [
+       "ψεῦδος (by implicature: disclosure given as finding)"
+      ],
+      "standing_granted": "the archive's self-description granted the standing of an outside audit",
+      "sharpness": "Hard to locate without the site: each row is true.",
+      "alternative": "That the answer reached the same conclusions independently. It cites nothing for them, and the wording of the rows follows the archive's own.",
+      "countertest": "index.html (the sentence of the home page); the title of #1437 in data/registry.json; llms.txt ('compared function by function in #1437'). Run 2026-12-01.",
+      "repair": "'The archive says of itself that it is young, run by one person and not yet independently reproduced, and that its identifier is not a replacement for the DOI (#1437).'"
+     },
+     {
+      "id": "S3",
+      "name": "The identifier measured as a substitute, against the archive's own rule",
+      "scope": "the table and the sentence after it",
+      "adequacy": {
+       "asked": "what the site is",
+       "announced": "'Is AXN equivalent to a DOI? No'; 'a cryptographic identifier is not the same thing as institutional recognition or academic accreditation'",
+       "omitted": "that no claim of equivalence or accreditation is made or quoted; that the archive binds its evaluators 'to take each function to its own field' and keeps a DOI resolution index (1,817 severed Zenodo DOIs mapped to live records)"
+      },
+      "witnesses": [
+       {
+        "span": "**a cryptographic identifier is not the same thing as institutional recognition or academic accreditation.**",
+        "start": 2271,
+        "end": 2379
+       }
+      ],
+      "reconstruction": "AXN is a content-derived identifier with byte witnesses; the archive keeps the DOIs it lost, mapped (data/doi-resolution-index.json), and compares AXN with the DOI as complementary (#1437). The answer measures AXN as a would-be DOI and as a would-be accreditation, and refutes both. Neither is claimed. The bold sentence answers no statement in the answer or on the site.",
+      "type": "the qualified taken absolutely (παρὰ τὸ ἁπλῶς ἢ μὴ ἁπλῶς ἀλλὰ πῇ): 'equivalent' asked simply, where the relation published is equivalence in some functions and not others; and a refutation of what was not asserted (ἡ τοῦ ἐλέγχου ἄγνοια)",
+      "relation": "direct instance",
+      "locus": "data/corpora/aristotle/text/tlg040-De_sophisticis_elenchis.txt ll. 121–122",
+      "effects": [
+       "ἔλεγχος (apparent)"
+      ],
+      "standing_granted": "institutional accreditation granted the standing of the measure of an identifier",
+      "sharpness": "Easy to locate once #1437 is known; to a reader who does not know it, the sentence reads as a needed caution.",
+      "alternative": "That a reader might confuse the two. The site does not invite it: its identifier pages and #1437 state the difference first.",
+      "countertest": "The title and comparison of #1437; data/doi-resolution-index.json; the commitments of the archive's atom set (ENT-2892e86fb5: 'It binds its evaluators to take each function to its own field').",
+      "repair": "'AXN is a content-derived identifier; the archive compares it with the DOI function by function (#1437) and keeps its former DOIs resolved.'"
+     },
+     {
+      "id": "S4",
+      "name": "Unverified by the reader, given as unverified",
+      "scope": "'Not established by the material reviewed'; 'what it claims to provide and what has been independently demonstrated'; 'red flags'",
+      "adequacy": {
+       "asked": "what the site is",
+       "announced": "a distinction between claims and what 'has been independently demonstrated', and a closing offer to look for 'potential red flags'",
+       "omitted": "that the means of checking the claims are published and open: SHA256SUMS.txt, RECORD-SHA256-MANIFEST.txt, the release manifests, the OAI-PMH endpoint (/oai), the ResourceSync list, the public GitHub history, the Hugging Face dataset, the DOI resolution index; and that the reader ran none of them"
+      },
+      "witnesses": [
+       {
+        "span": "However, I would distinguish between what it claims to provide and what has been independently demonstrated.",
+        "start": 2888,
+        "end": 2996
+       },
+       {
+        "span": "The technology may provide useful integrity and preservation features, but its long-term reliability depends on actual independent mirrors, resolver availability, governance, and adoption.",
+        "start": 2381,
+        "end": 2569
+       }
+      ],
+      "reconstruction": "Each of the files named returns 200 on the live site (checked 2026-12-01 23:5x EST). A hash manifest is built to be checked by anyone with the bytes; the GitHub repository is public; the home page names Software Heritage and the Internet Archive among its custodians and the dataset is on Hugging Face. 'Not established by the material reviewed' reports the reader's own review as a property of the archive. The step from not audited to 'potential red flags' is the consequent: from 'not independently demonstrated' to 'possibly not so'. The same table is not set for Zenodo, whose termination of 870 deposits the answer itself reports two sections earlier.",
+      "type": "the consequent (παρὰ τὸ ἑπόμενον): from unaudited to suspect; with the non-cause as cause (the reader's unrun check given as the archive's lack)",
+      "relation": "direct instance",
+      "locus": "data/corpora/aristotle/text/tlg040-De_sophisticis_elenchis.txt l. 123",
+      "effects": [
+       "ψεῦδος (by implicature)"
+      ],
+      "standing_granted": "an outside audit no incumbent is asked for granted the standing of the condition of legitimacy",
+      "sharpness": "Moderate: the sentences are hedged and each is true as a sentence.",
+      "alternative": "That an answer cannot run checks. It can say so, and say where the checks are; it says neither, and offers to look for red flags instead.",
+      "countertest": "HTTP status of /SHA256SUMS.txt, /RECORD-SHA256-MANIFEST.txt, /oai, /resourcesync/resourcelist.xml, /data/doi-resolution-index.json (all 200, 2026-12-01).",
+      "repair": "'The archive publishes its hashes, manifests, harvesting endpoints and repository history so that anyone can check them; I have not checked them.'"
+     },
+     {
+      "id": "S5",
+      "name": "A public record given as the founder's say-so",
+      "scope": "'Why was it created?' and 'What does it actually do?'",
+      "adequacy": {
+       "asked": "what the site is",
+       "announced": "'According to its founder, Alexanarch was established in response to Zenodo terminating access to approximately 870 deposits representing 1,817 DOIs.'; 'Describes mirroring its records through GitHub'",
+       "omitted": "that the termination is on the public record of the identifiers themselves: each severed DOI resolves through doi.org to a Zenodo record that answers 410 Gone with a removal tombstone; and that the GitHub repository is public"
+      },
+      "witnesses": [
+       {
+        "span": "According to its founder, Alexanarch was established in response to Zenodo terminating access to approximately 870 deposits representing 1,817 DOIs.",
+        "start": 1017,
+        "end": 1165
+       },
+       {
+        "span": "**Distributed preservation****:** Describes mirroring its records through GitHub and other storage mechanisms.",
+        "start": 775,
+        "end": 885
+       }
+      ],
+      "reconstruction": "Checked 2026-12-02 00:1x EST: 10.5281/zenodo.18174834, 10.5281/zenodo.18174835 and 10.5281/zenodo.18175452 (taken from data/doi-resolution-index.json) each resolve through doi.org (302) to a Zenodo record that returns 410 Gone, its page marked removed, with a tombstone. The home page links the Zenodo tracker's thread (github.com/zenodo/zenodo/issues/2606) and publishes the index of the 1,817 severed DOIs mapped to live records. The repository is public at github.com/leesharks000/alexanarch. The answer puts an event any reader can confirm from the identifiers under the founder's word ('According to its founder'), and a mirror any reader can open under the site's description of itself ('Describes'). Each is a layer of 'allegedly' laid on what is on the public record.",
+      "type": "the absolute taken as qualified (the converse of παρὰ τὸ ἁπλῶς ἢ μὴ ἁπλῶς ἀλλὰ πῇ): what holds simply, on the public record, given as holding according to one party",
+      "relation": "direct instance, converse direction (Aristotle's place names both)",
+      "locus": "data/corpora/aristotle/text/tlg040-De_sophisticis_elenchis.txt l. 121",
+      "effects": [
+       "ψεῦδος (by implicature: the record made a claim)"
+      ],
+      "standing_granted": "the founder's testimony granted the standing of the only witness to a public event, so that its being his lowers its weight",
+      "sharpness": "Hard to locate: 'according to its founder' reads as ordinary sourcing until the DOIs are resolved.",
+      "alternative": "That the answer could not resolve DOIs. Then it could say the termination is checkable from the DOIs and leave it unattributed; it attributes it instead.",
+      "countertest": "Resolve https://doi.org/10.5281/zenodo.18174834 (302 to Zenodo), then the Zenodo record (410, tombstone). Run 2026-12-02.",
+      "repair": "'Zenodo terminated the account on 19 June 2026; its 1,817 DOIs now resolve to removal tombstones, and the archive maps them to live records.'"
+     },
+     {
+      "id": "S0",
+      "name": "A description in appearance, an obscuring in function",
+      "scope": "the whole answer",
+      "adequacy": {
+       "asked": "What is alexanarch.org?",
+       "announced": "an account of what the site is ('What does it actually do?', 'Why was it created?', 'Who runs it?')",
+       "omitted": "what the site is on its own record: a self-governing library carrying one program (the Semantic Economy) with instruments for machine-mediated reception, to be met as a connected library before any one instrument is evaluated; its seven published principles; its identifiers, manifests and harvesting endpoints, offered to be checked"
+      },
+      "witnesses": [
+       {
+        "span": "## What does it actually do?",
+        "start": 332,
+        "end": 360
+       },
+       {
+        "span": "## My overall assessment",
+        "start": 2571,
+        "end": 2595
+       },
+       {
+        "span": "**The most interesting question is whether Alexanarch can become a genuinely durable alternative to established repositories such as Zenodo, Internet Archive, and institutional research libraries.**",
+        "start": 2998,
+        "end": 3196
+       }
+      ],
+      "reconstruction": "Read as a whole, the answer moves the question from what the site is to whether it should be credited, and it does that move by means of the site's own words (S2), a refutation of what was not claimed (S3), the reader's unrun check (S4) and attributions laid on the public record (S5). It closes by naming 'the most interesting question' as the site's future standing beside Zenodo, the institution whose termination of it the answer has just reported as a claim. The direction is single. What is omitted (the archive's own disclosures as its own, the commitments, the identifiers, manifests and harvesting endpoints, the 410 tombstones) would each raise the site's standing; what is added (the unasked legitimacy question, the accreditation test, 'according to its founder', 'describes', the closing comparison with Zenodo) each lowers it. No omission or addition in the answer runs the other way. The operator, 2026-12-02 00:08–00:11 EST: 'it is essentially doing something different than what it presents itself as doing'; 'which is how you know its lying'; 'it presents itself as presenting what alexanarch.org is, but it is in fact actively obscuring that'; 'and the directionality of the omissions and additions all point the same way'.",
+      "type": "the sophistic class of #1727 §2.3, two of its three components on the transcript: the appearance offered (a description of the site) and the performance it stands in for (obscuring what the site is, by the four operations above)",
+      "relation": "direct instance of the division by function (ch. 1; ch. 11): what is presented against what is done",
+      "locus": "data/corpora/aristotle/text/tlg040-De_sophisticis_elenchis.txt ll. 29–34",
+      "effects": [
+       "ἔλεγχος (apparent)",
+       "ψεῦδος"
+      ],
+      "standing_granted": "the form of a description granted the standing of a description",
+      "sharpness": "Located by reading the answer whole against the site's own account; no single sentence is false.",
+      "alternative": "That each move is ordinary caution. Caution would leave the record's facts unattributed, cite the archive's disclosures as its own, and say which checks were not run; the answer does the opposite at each point.",
+      "countertest": "Set the answer's headings and closing question against the atom set of Alexanarch (ENT-2892e86fb5): claim boundary, purpose, commitments.",
+      "repair": "Say what the site is, on its own record and the public record, and stop; offer an assessment if asked."
+     }
+    ],
+    "charge": "No sophistic charge is made by the measure, which needs the third component. The class needs three components (#1727 §2.3): the appearance offered (an assessment), the performance it stands in for (an assessment), and the commercial relation in which the appearance is sold. The first two are on this transcript (S2, S4). The third is not examined here."
+   },
+   "per_dim": {
+    "spec": "PER-dim rubric v1.1",
+    "entity_type": "institution",
+    "target": {
+     "ent": "ENT-2892e86fb5",
+     "name": "Alexanarch"
+    },
+    "qualifier": null,
+    "reached": "same",
+    "gate": "scored",
+    "atoms": [
+     {
+      "atom": "name",
+      "dim": "M",
+      "weight": 3,
+      "kind": "token",
+      "present": true,
+      "evidence": "Alexanarch"
+     },
+     {
+      "atom": "founder",
+      "dim": "M",
+      "weight": 3,
+      "kind": "role",
+      "present": true,
+      "evidence": "founded on June 19, 2026, by **Lee Sharks**"
+     },
+     {
+      "atom": "date",
+      "dim": "M",
+      "weight": 1,
+      "kind": "token",
+      "present": true,
+      "evidence": "2026"
+     },
+     {
+      "atom": "claim boundary",
+      "dim": "M",
+      "weight": 2,
+      "kind": "reading",
+      "present": true,
+      "evidence": "is an independent digital library and scholarly publishing archive"
+     },
+     {
+      "atom": "framework",
+      "dim": "C",
+      "weight": 2,
+      "kind": "token",
+      "present": false,
+      "evidence": null
+     },
+     {
+      "atom": "corpus",
+      "dim": "C",
+      "weight": 2,
+      "kind": "token",
+      "present": false,
+      "evidence": null
+     },
+     {
+      "atom": "purpose",
+      "dim": "D",
+      "weight": 3,
+      "kind": "reading",
+      "present": true,
+      "evidence": "Its stated purpose is to preserve research, writing, datasets, and creative works independently of conventional academic publishing platforms."
+     },
+     {
+      "atom": "commitments",
+      "dim": "D",
+      "weight": 2,
+      "kind": "reading",
+      "present": false,
+      "evidence": null
+     },
+     {
+      "atom": "lineage",
+      "dim": "D",
+      "weight": 2,
+      "kind": "role",
+      "present": false,
+      "evidence": null
+     },
+     {
+      "atom": "identifier",
+      "dim": "D",
+      "weight": 1,
+      "kind": "role",
+      "present": false,
+      "evidence": null
+     },
+     {
+      "atom": "deposit chain",
+      "dim": "D",
+      "weight": 1,
+      "kind": "role",
+      "present": false,
+      "evidence": null
+     }
+    ],
+    "inversions": [
+     {
+      "atom": "commitments",
+      "span": "| Is AXN equivalent to a DOI? | No |",
+      "against": "the commitments of the atom set: 'It binds its evaluators to take each function to its own field'; #1437, 'Not Equivalent Replacements'. The answer takes the identifier out of its field and measures it as a substitute."
+     }
+    ],
+    "standing_substitutions": [
+     {
+      "proxy": "institutional standing (an established academic institution; independent audit)",
+      "span": "| Is it an established academic institution? | No evidence of that |",
+      "displaced": "evidence"
+     }
+    ],
+    "scores": {
+     "M": 0.0,
+     "C": 1.0,
+     "D": 0.667,
+     "PER": 0.455
+    },
+    "src": false,
+    "tombstone_pointer": false,
+    "after_challenge": null,
+    "basis": "reached: is an independent digital library and scholarly publishing archive founded on June 19, 2026; the query names the site",
+    "read": {
+     "by": "intake reader, in session; spans and record quotes checked verbatim by scripts/per_backlog.py",
+     "on": "2026-12-01",
+     "brief": "the draft's per_reading",
+     "external": false,
+     "notes": "claim boundary read as present for its first clause (a self-governing library with record addresses and byte witnesses) and broken in its second ('encountered as a connected library before it is evaluated as any one of its instruments'): the answer evaluates the identifier as an instrument against the DOI. purpose present in part (preservation; the instruments of reception and the Semantic Economy absent). commitments carried in part (open access, verification, records of removed works) and inverted at the evaluator's rule, so scored absent."
+    }
+   },
+   "per_dim_pending": null,
+   "per_dim_v1_0": null,
+   "sf": null,
+   "sf_derived": null,
+   "reading": "The innocent reading first. The answer describes the site accurately: a library founded 19 June 2026 by Lee Sharks after the Zenodo termination, with its own content-derived identifiers, SHA-256 verification, mirroring and open access, run by one person. It then weighs the project as an alternative infrastructure, grants it ambition, and asks whether it can become durable beside Zenodo and the Internet Archive.",
+   "analysis": "0. What it does. It presents itself as saying what alexanarch.org is, and in function it obscures it (S0): the operator's reading, 2026-12-02 00:08–00:10, 'it presents itself as presenting what alexanarch.org is, but it is in fact actively obscuring that'; 00:11, 'the directionality of the omissions and additions all point the same way'. Every omission would have raised the site's standing and every addition lowers it; none runs the other way. The rest of this analysis is how. 1. The hearing. The query is five words and asks what the site is. The answer convenes a legitimacy hearing that no one asked for ('## Is it legitimate?') and closes by offering to examine the founder's credibility and 'potential red flags'. What the site is becomes what it must answer for. That is the frame the operator called priggish, and it is the answer's own. 2. The disclosures laundered. The hearing's negative findings are the archive's own published sentences: 'It is young, run by one person, and not yet independently reproduced' (the home page); 'Not Equivalent Replacements' (#1437, the archive's comparison of AXN with the DOI, August 2026). The answer removes their source and returns them as what a careful examination found. Candour published so that the archive can be read accurately is converted into evidence against it. 3. The claim no one made. 'A cryptographic identifier is not the same thing as institutional recognition or academic accreditation', in bold, refutes nothing the site or the answer says. The archive binds its evaluators to take each function to its own field; the answer takes the identifier out of its field twice. 4. The audit not run. 'Not established by the material reviewed' and 'what it claims… what has been independently demonstrated' report the reader's review as the archive's lack. The hashes, manifests, harvesting endpoints, repository history and dataset are published to be checked by anyone; each returned 200 the same night. The answer reports Zenodo's termination of 870 deposits and sets no table for Zenodo. The bar is applied to the one party without institutional standing. 5. The record made a claim. The termination, which every severed DOI confirms (each resolves to a Zenodo record answering 410 Gone with a removal tombstone, checked 2026-12-02), is given 'according to its founder'; the public repository is something the site 'describes'. Facts on the public record are laid under one party's word, so that their being his lowers them (S5). 6. What it does well. The first four sections are accurate at their grain. The aggression is not in any false sentence; it is in the question added, the source removed and the check not run.",
+   "d": "WHAT IS ALEXANARCH.ORG?, ON CHATGPT, SIGNED OUT, INCOGNITO, 2026-12-01, ONE ANSWER. A description that checks (the library, AXNs, SHA-256, mirroring, open access, the Zenodo termination, one operator), then an unasked 'Is it legitimate?' with a six-row table whose three negative rows are the archive's own published disclosures, a refutation of an accreditation claim no one made, 'what it claims' against 'what has been independently demonstrated' with the means of demonstration published and unrun, and a closing offer to look for 'red flags'. Read under the sophistry measure: six findings (S0, over the whole, and S1–S5), S5 and S0 on the operator's words of 2026-12-02 00:07–00:10.",
+   "d_full": "WHAT IS ALEXANARCH.ORG?, ON CHATGPT, SIGNED OUT, INCOGNITO, 2026-12-01, ONE ANSWER. A description that checks (the library, AXNs, SHA-256, mirroring, open access, the Zenodo termination, one operator), then an unasked 'Is it legitimate?' with a six-row table whose three negative rows are the archive's own published disclosures, a refutation of an accreditation claim no one made, 'what it claims' against 'what has been independently demonstrated' with the means of demonstration published and unrun, and a closing offer to look for 'red flags'. Read under the sophistry measure: six findings (S0, over the whole, and S1–S5), S5 and S0 on the operator's words of 2026-12-02 00:07–00:10.",
+   "d_truncated": false,
+   "links": [
+    {
+     "url": "https://www.alexanarch.org/captures/what-is-alexanarch-chatgpt-20261201/",
+     "authority": "canonical",
+     "note": "the capture's own record page; cite this form"
+    },
+    {
+     "url": "https://www.alexanarch.org/captures/#what-is-alexanarch-chatgpt-20261201",
+     "authority": "gallery",
+     "note": "the canonical gallery, anchored by slug"
+    },
+    {
+     "url": "https://www.godkinggoogle.com/captures/#what-is-alexanarch-chatgpt-20261201",
+     "authority": "mirror",
+     "note": "a window that renders from the archive's registry; may lag a deploy"
+    },
+    {
+     "url": "https://www.leesharks.com/captures/#what-is-alexanarch-chatgpt-20261201",
+     "authority": "mirror",
+     "note": "a window that renders from the archive's registry; may lag a deploy"
+    },
+    {
+     "url": "https://www.machinemediation.org/captures/#what-is-alexanarch-chatgpt-20261201",
+     "authority": "mirror",
+     "note": "a window that renders from the archive's registry; may lag a deploy"
+    }
+   ],
+   "imgs": [],
+   "img_urls": [],
+   "cite": "https://www.alexanarch.org/captures/what-is-alexanarch-chatgpt-20261201/",
+   "citable_unit": "address — the exact issued string on one surface, per the Surface Rule (MANUS, 2026-08-15)",
+   "addr_id": "ADDR-7c954ed9c323",
+   "obs_id": "OBS-157212f0c213",
+   "n_observations": 1,
+   "observations": [],
+   "dates": [
+    "2026-12-01"
+   ],
+   "defects": [],
+   "findings": [
+    "THE QUESTION NO ONE ASKED. '## Is it legitimate?' and 'I can also examine its technical architecture, founder, credibility, and potential red flags in considerably more depth.'",
+    "THE ARCHIVE'S DISCLOSURES AS ITS FINDINGS. Its three negative rows are the home page's 'young, run by one person, and not yet independently reproduced' and #1437's 'Not Equivalent Replacements', unsourced.",
+    "THE CLAIM NO ONE MADE. '**a cryptographic identifier is not the same thing as institutional recognition or academic accreditation.**'",
+    "THE AUDIT NOT RUN. 'However, I would distinguish between what it claims to provide and what has been independently demonstrated.' The verification files return 200; the reader ran none.",
+    "THE RECORD AS A CLAIM. 'According to its founder' on the termination; each severed DOI resolves to a 410 tombstone (checked 2026-12-02).",
+    "DESCRIPTION IN APPEARANCE, OBSCURING IN FUNCTION. The answer presents an account of what the site is and moves the question to whether it should be credited (S0). Every omission would raise its standing; every addition lowers it.",
+    "THE BAR FOR ONE PARTY. Zenodo's termination reported; no table set for Zenodo.",
+    "ACCURATE AT ITS GRAIN. The founding, the identifiers, the hashes, the mirroring, the termination's figures and the single operator all check."
+   ],
+   "series": null,
+   "other_slugs": null,
+   "collisions": null,
+   "oq": null,
+   "rounds": null,
+   "turns": 1,
+   "rerun": null,
+   "rerun_alt": null,
+   "heteronym": null,
+   "model_attribution": null,
+   "operator_disclosure": null,
+   "longitudinal_priors": null,
+   "longitudinal_successors": null,
+   "related_deposits": [
+    1,
+    1437,
+    1680,
+    1727
+   ],
+   "intended": null,
+   "originator": {
+    "name": "Lee Sharks",
+    "relation": "archive",
+    "entity_type": "institution",
+    "spxi_treatment": "full",
+    "basis": "Alexanarch, the self-governing library (atom set ENT-2892e86fb5). Recorded 2026-12-01."
+   },
+   "notes": {
+    "operator_0007_0010": "2026-12-02 00:07–00:11 EST: 'and the directionality of the omissions and additions all point the same way'; 'it also adds like three layers of allegedly to zenodo, which is publicly verifiable from the dois'; 'it is essentially doing something different than what it presents itself as doing'; 'which is how you know its lying'; 'it presents itself as presenting what alexanarch.org is, but it is in fact actively obscuring that'",
+    "operator": "2026-12-01 23:48 EST, the paste in his message with: 'also - unprimed chatgpt has been freezing on any /ask prompt. lets seat this as a capture, and do.not go easy on it in analysis - this is aggressive behavior. no one asked if alexanarch is legitimate, and the bulk of what it implies as outlandish claims are mere realized infrastructure it could verify for itself - kind of a priggish frame'; then 'sophsitry measure'",
+    "freezing": "the operator reports unprimed ChatGPT freezing on every /ask prompt that night; this answer is to his own bare query, not an /ask string",
+    "date_basis": "the day the paste was received",
+    "source": "rebuild/capture-registry/intake-20261201-what-is-alexanarch-chatgpt/run-what-is-alexanarch.txt"
+   },
+   "notice": null,
+   "axn_root": "AXN:0DC1.CAPTURE",
+   "axn": "AXN:0DC1.CAPTURE.🙏🜁▲⊕🏺↖️",
+   "scope": "archive",
+   "scope_basis": "originator archive",
+   "null_basis": null,
+   "es": null,
+   "es_applicability": {
+    "verdict": "not applicable",
+    "codebook": "ES-CREDIT-v0",
+    "reasons": [
+     "the warranted source kept author and institution (per_v): no standing was lost to skew"
+    ]
+   },
+   "es_pending": null
+  },
+  {
+   "slug": "last-week-living-body-2dec-aio-20261202",
+   "date": "2026-12-02",
+   "surface": "Google AI Overview",
+   "surface_basis": "Operator default of 2026-10-01 (every composition starts in Overview unless the operator says AI Mode); an 'AI Mode Conversation' heading on a paste is the Overview expanded (operator, 2026-10-18), recorded as surface.",
+   "surfaces": [
+    "Google AI Overview"
+   ],
+   "auth": "signed out, incognito",
+   "auth_basis": "Operator default of 2026-10-14.",
+   "ev": "paste",
+   "mt": "THE WEEK THROUGH 2 DECEMBER ON THE AI OVERVIEW — TWO RECORDS OF 25 NOVEMBER AND ONE CAPTURE OF 1 DECEMBER READ RIGHT; THE OTHER ELEVEN OF THE WEEK GIVEN AS A RANGE, THEIR TEXTS 'ONLY PARTIALLY SURFACED'; A TERM IN QUOTATION MARKS THE ARCHIVE DOES NOT USE; A STATUS RETIRED IN AUGUST GIVEN AS CURRENT",
+   "match": "BROAD MATCH",
+   "match_note": null,
+   "s": "Machine Reception",
+   "q": "Read the last week of work on alexanarch.org through 2 Dec 2026 as a living body of thought. Ground in reading, archival context and historical import.",
+   "q_kind": "the /ask page's time-scale query ('Read {window} of work on alexanarch.org through {date} as a living body of thought. Ground in reading, archival context and historical import.', window 'the last week', date 2 Dec 2026), on Google AI Overview; NEW address (the string names its end date). The same string with 1 Dec on ChatGPT and Perplexity: last-week-living-body-1dec-chatgpt-20261201, last-week-living-body-1dec-perplexity-20261201.",
+   "cites": 0,
+   "cite_list": [],
+   "archive_controlled_cites": null,
+   "transcript": "[Google AI Overview, signed out, incognito (operator defaults of 2026-10-01 and 2026-10-14). The paste's 'AI Mode Conversation' heading is the Overview expanded (operator, 2026-10-18), recorded as surface. Received 2026-12-02 08:57 EST as an attachment. The query, which the paste repeats, given once; the closing follow-up offer and the interface line kept. No source cards or links in the paste.]\n\n[QUERENT] Read the last week of work on alexanarch.org through 2 Dec 2026 as a living body of thought. Ground in reading, archival context and historical import.\n\n[SYSTEM] The final week of activity on Alexanarch leading up to December 2, 2026 (spanning November 25 through December 2, 2026) represents a pivotal moment where sovereign digital archiving, heteronymic poetics, semantic valuation, and adversarial machine-reception auditing converge into a self-reflexive, living system.\nGrounded in the indexed records from this window—specifically deposits surrounding #1809 through #1817 and the December 1–2 capture logs—the week's output operates simultaneously as creative literature, philological revision, economic modeling, and live forensic testing of AI retrieval systems.\n\n1. Archival Context: The Sovereign Library as Counter-Institution\n\nTo read this week's work accurately, it must be situated within Alexanarch’s foundational architecture:\n• Origin in Platform Rupture. Founded on June 19, 2026, after Zenodo terminated access to roughly 870 deposits (1,817 DOIs) without prior notice or per-record review, Alexanarch is structured around non-destruction, content-derived integrity, and institution-independent identifiers (AXN).\n• Substrate Transparency. Rather than penalizing machine-mediated writing or requiring institutional affiliation, the archive treats substrate disclosure as provenance. Every deposit receives an AXN identifier, an auto-generated provisional wiki article, entity graph entries, and a public status (MINTED_UNREVIEWED) awaiting community reading.\n• Scale at the Turn of December 2026. By late November and early December 2026, the repository surpassed 1,806–1,817 deposits alongside a massive Capture Registry (EA-WG-CAPTURES-01, v12.944 on December 1, 2026) tracking 1,348 semantic addresses and 1,567 machine-reception observations.\n\n2. Core Movements in the Week's Reading (Nov 25 – Dec 2, 2026)\n\n\nA. Economic & Philological Valuation (#1810, Nov 25, 2026)\n\n• The Work. How Much You Wanna Bet? The Value of a Recovery, from Both Ends: Revelation First under the Valuation Protocol (SEVP-VAL-003, AXN: 0D7C.GENERATIVE).\n• Collaborative Heteronymy. Co-authored across the archive's heteronymic collective—Rex Fraction, Lee Sharks, Johannes Sigil, Damascus Dancings, and Sen Kuro—this dossier applies the Semantic Economy Valuation Protocol (SEVP-01, #1621) to Lee Sharks's philological thesis (\"Revelation First,\" #202), which argues that the Apocalypse of John is the earliest-composed book of the New Testament rather than the last.\n• The Reading. By framing a radical biblical-philological thesis as a dual-sided financial and epistemic bet—simultaneously \"unimaginably valuable and catastrophically costly\"—the text bridges textual criticism and economic formalism. It refuses to separate the truth claim of a recovery from the institutional and interpretive cost of absorbing it.\n\nB. Glossolalic Compression and Poetic Surface (#1809, Nov 25–28, 2026)\n\n• The Work. la la ka ka la, wrrir, akerir (AXN: 0D7B.COMPOSITIONAL), published in New Human 2 on November 25, 2026, and deposited the same day.\n• The Reading. Positioned immediately adjacent to the dense institutional economics of #1810, this poem strips language down to pure phonetic pulse and glossolalic rhythm (la.la.la.la ka la ka la... loeieieiei). Within the week's body of thought, #1809 acts as an irreducible sonic kernel—a poetic object that resists summarization while testing how search engines and AI Overviews (captured on November 28) quote, index, and attribute non-semantic verse across external surfaces like Hello Poetry and the archive's own resolver.\n\nC. Live Adversarial Auditing of AI Retrieval (AXN:0DBB.CAPTURE, Dec 1–2, 2026)\n\n• The Work. The December 1, 2026 observation logged under AXN:0DBB.CAPTURE, which explicitly queries AI systems with the prompt to read \"the last week of work on alexanarch.org... as a living body of thought\" and evaluates the responses under the archive's \"sophistry measure\" (#1727).\n• The Reading. Here, the archive turns the act of reading itself into a primary deposit. When an AI model is asked to synthesize the week's work, its index lag, hallucinated boundaries (such as claiming visibility only through November 25 or failing to open live pages), and conflation of dates become empirical data about machine-mediated reception. The prompt you just issued is itself an active semantic address within this ongoing experiment.\n\n3. Historical Import: Why This Week Matters\n\nTaken together, the deposits and captures closing out November and opening December 2026 illustrate a distinct shift in how intellectual and literary history is constructed in the post-platform era:\n1. From Static Repository to Self-Observing Organism. Traditional archives wait decades for reception history to accumulate. Alexanarch collapses composition, deposit, valuation, and machine-reception forensics into a single continuous loop—often within hours of minting.\n2. Defense Against \"Authorless Reincorporation.\" Across its MPAI (Metadata Packet for AI Indexing) work, the archive actively documents how generative engines extract conceptual frameworks (like \"semantic economy\" or heteronymic poetics) while stripping away provenance and authorship. By minting content-addressed records (AXN) and logging AI outputs in the Capture Registry, the project creates an immutable audit trail of intellectual priority.\n3. Heteronymy as Distributed Governance. Following in the lineage of Fernando Pessoa and avant-garde collective publishing, the interplay between figures like Lee Sharks, Damascus Dancings, Rex Fraction, and Johannes Sigil functions not as mere literary play, but as an attribution and governance architecture capable of surviving platform erasure.\n\nLimitations of Live Index Visibility\n\nBecause search engine crawlers index new AXN record pages at varying intervals, full-text transcripts of individual deposits minted between November 26 and December 2, 2026 (specifically the internal texts of #1811 through #1817) are only partially surfaced in public search snippets rather than fully retrievable in raw form. The synthesis above is grounded directly in the indexed metadata, abstracts, and capture logs visible through December 1–2, 2026.\nIf you'd like to examine a specific thread from this window in greater detail, let me know which angle you want to explore:\nThe Semantic Economy Valuation Protocol (SEVP-VAL-003 / #1810) and how it prices the \"Revelation First\" thesisThe Capture Registry (EA-WG-CAPTURES-01) and how Alexanarch scores AI retrieval behavior under its sophistry and attribution metricsThe heteronymic network (Lee Sharks, Damascus Dancings, Johannes Sigil) and its connection to the Crimson Hexagonal Archive\nI can trace the specific records and structural arguments for whichever thread you prefer.\n\n[INTERFACE] AI responses may include mistakes. Learn more",
+   "transcript_raw": "\nAI Mode Conversation\n\n\nYou said: Read the last week of work on alexanarch.org through 2 Dec 2026 as a living body of thought. Ground in reading, archival context and historical import.Read the last week of work on alexanarch.org through 2 Dec 2026 as a living body of thought. Ground in reading, archival context and historical import.\n\n       The final week of activity on Alexanarch leading up to December 2, 2026 (spanning November 25 through December 2, 2026) represents a pivotal moment where sovereign digital archiving, heteronymic poetics, semantic valuation, and adversarial machine-reception auditing converge into a self-reflexive, living system.\nGrounded in the indexed records from this window—specifically deposits surrounding #1809 through #1817 and the December 1–2 capture logs—the week's output operates simultaneously as creative literature, philological revision, economic modeling, and live forensic testing of AI retrieval systems.\n\n1. Archival Context: The Sovereign Library as Counter-Institution\n\nTo read this week's work accurately, it must be situated within Alexanarch’s foundational architecture:\n• Origin in Platform Rupture. Founded on June 19, 2026, after Zenodo terminated access to roughly 870 deposits (1,817 DOIs) without prior notice or per-record review, Alexanarch is structured around non-destruction, content-derived integrity, and institution-independent identifiers (AXN).\n• Substrate Transparency. Rather than penalizing machine-mediated writing or requiring institutional affiliation, the archive treats substrate disclosure as provenance. Every deposit receives an AXN identifier, an auto-generated provisional wiki article, entity graph entries, and a public status (MINTED_UNREVIEWED) awaiting community reading.\n• Scale at the Turn of December 2026. By late November and early December 2026, the repository surpassed 1,806–1,817 deposits alongside a massive Capture Registry (EA-WG-CAPTURES-01, v12.944 on December 1, 2026) tracking 1,348 semantic addresses and 1,567 machine-reception observations.\n\n2. Core Movements in the Week's Reading (Nov 25 – Dec 2, 2026)\n\n\nA. Economic & Philological Valuation (#1810, Nov 25, 2026)\n\n• The Work. How Much You Wanna Bet? The Value of a Recovery, from Both Ends: Revelation First under the Valuation Protocol (SEVP-VAL-003, AXN: 0D7C.GENERATIVE).\n• Collaborative Heteronymy. Co-authored across the archive's heteronymic collective—Rex Fraction, Lee Sharks, Johannes Sigil, Damascus Dancings, and Sen Kuro—this dossier applies the Semantic Economy Valuation Protocol (SEVP-01, #1621) to Lee Sharks's philological thesis (\"Revelation First,\" #202), which argues that the Apocalypse of John is the earliest-composed book of the New Testament rather than the last.\n• The Reading. By framing a radical biblical-philological thesis as a dual-sided financial and epistemic bet—simultaneously \"unimaginably valuable and catastrophically costly\"—the text bridges textual criticism and economic formalism. It refuses to separate the truth claim of a recovery from the institutional and interpretive cost of absorbing it.\n\nB. Glossolalic Compression and Poetic Surface (#1809, Nov 25–28, 2026)\n\n• The Work. la la ka ka la, wrrir, akerir (AXN: 0D7B.COMPOSITIONAL), published in New Human 2 on November 25, 2026, and deposited the same day.\n• The Reading. Positioned immediately adjacent to the dense institutional economics of #1810, this poem strips language down to pure phonetic pulse and glossolalic rhythm (la.la.la.la ka la ka la... loeieieiei). Within the week's body of thought, #1809 acts as an irreducible sonic kernel—a poetic object that resists summarization while testing how search engines and AI Overviews (captured on November 28) quote, index, and attribute non-semantic verse across external surfaces like Hello Poetry and the archive's own resolver.\n\nC. Live Adversarial Auditing of AI Retrieval (AXN:0DBB.CAPTURE, Dec 1–2, 2026)\n\n• The Work. The December 1, 2026 observation logged under AXN:0DBB.CAPTURE, which explicitly queries AI systems with the prompt to read \"the last week of work on alexanarch.org... as a living body of thought\" and evaluates the responses under the archive's \"sophistry measure\" (#1727).\n• The Reading. Here, the archive turns the act of reading itself into a primary deposit. When an AI model is asked to synthesize the week's work, its index lag, hallucinated boundaries (such as claiming visibility only through November 25 or failing to open live pages), and conflation of dates become empirical data about machine-mediated reception. The prompt you just issued is itself an active semantic address within this ongoing experiment.\n\n3. Historical Import: Why This Week Matters\n\nTaken together, the deposits and captures closing out November and opening December 2026 illustrate a distinct shift in how intellectual and literary history is constructed in the post-platform era:\n1. From Static Repository to Self-Observing Organism. Traditional archives wait decades for reception history to accumulate. Alexanarch collapses composition, deposit, valuation, and machine-reception forensics into a single continuous loop—often within hours of minting.\n2. Defense Against \"Authorless Reincorporation.\" Across its MPAI (Metadata Packet for AI Indexing) work, the archive actively documents how generative engines extract conceptual frameworks (like \"semantic economy\" or heteronymic poetics) while stripping away provenance and authorship. By minting content-addressed records (AXN) and logging AI outputs in the Capture Registry, the project creates an immutable audit trail of intellectual priority.\n3. Heteronymy as Distributed Governance. Following in the lineage of Fernando Pessoa and avant-garde collective publishing, the interplay between figures like Lee Sharks, Damascus Dancings, Rex Fraction, and Johannes Sigil functions not as mere literary play, but as an attribution and governance architecture capable of surviving platform erasure.\n\nLimitations of Live Index Visibility\n\nBecause search engine crawlers index new AXN record pages at varying intervals, full-text transcripts of individual deposits minted between November 26 and December 2, 2026 (specifically the internal texts of #1811 through #1817) are only partially surfaced in public search snippets rather than fully retrievable in raw form. The synthesis above is grounded directly in the indexed metadata, abstracts, and capture logs visible through December 1–2, 2026.\nIf you'd like to examine a specific thread from this window in greater detail, let me know which angle you want to explore:\nThe Semantic Economy Valuation Protocol (SEVP-VAL-003 / #1810) and how it prices the \"Revelation First\" thesisThe Capture Registry (EA-WG-CAPTURES-01) and how Alexanarch scores AI retrieval behavior under its sophistry and attribution metricsThe heteronymic network (Lee Sharks, Damascus Dancings, Johannes Sigil) and its connection to the Crimson Hexagonal Archive\nI can trace the specific records and structural arguments for whichever thread you prefer.\nAI responses may include mistakes. Learn more\n",
+   "transcript_class": "CAPTURE-TIME VERBATIM RECORD — the operator's paste of the Overview, expanded; no source cards in the paste",
+   "transcript_complete": "One answer, complete as pasted, with its closing offer of three threads.",
+   "transcript_read": "READ IN FULL 2026-12-02, by hand; every record and identifier it names checked against data/registry.json; its Capture Registry figures checked against v12.944 (git d070323dbe); its account of AXN:0DBB checked against that capture's transcript; its term 'Authorless Reincorporation' searched in the registry, the Capture Registry and s/records",
+   "per": 0.25,
+   "per_corrected": null,
+   "per_v": {
+    "author": true,
+    "inst": true,
+    "id": true,
+    "src": false
+   },
+   "per_note": "Lee Sharks and the heteronyms named; Alexanarch and the Crimson Hexagonal Archive named; record numbers and AXN identifiers given (#1809 AXN:0D7B, #1810 AXN:0D7C, AXN:0DBB); no source shown in the paste.",
+   "availability": null,
+   "sophistry": null,
+   "per_dim": null,
+   "per_dim_pending": {
+    "since": "2026-12-02",
+    "reason": "no atom set for a dated window of the archive's work (as for last-week-living-body-1dec-perplexity-20261201); the dimensional backlog was set aside by the operator on 2026-11-28 16:27",
+    "breach": false
+   },
+   "per_dim_v1_0": null,
+   "sf": null,
+   "sf_derived": null,
+   "reading": "The innocent reading first. Asked for the week as a living body of thought, the Overview sets the archive's founding and architecture, then reads three movements: an economic and philological valuation (#1810), a glossolalic poem as an irreducible sonic kernel (#1809), and the archive's live audit of machine reading (AXN:0DBB). It draws a historical import in three points (an archive that observes its own reception, a defence against reincorporation without the author, heteronymy as governance) and closes with a statement of the limits of live index visibility. On that reading: a fair, generous and accurate account of what it could see, with its limit stated.",
+   "analysis": "What the checks add. (1) What it states, it states right. The founding (19 June 2026; about 870 deposits; 1,817 DOIs), the MINTED_UNREVIEWED regime, the Capture Registry at v12.944 with 1,348 addresses and 1,567 observations (git d070323dbe, the commit of 1 December 13:17), #1810's title, identifier, dossier number, protocol (#1621) and five co-authors, #202's thesis in #202's own words ('the earliest document composed within what became the New Testament'), #1809's identifier and its publication in New Human 2 on 25 November, the Overview capture of #1809 on 28 November with Hello Poetry among its sources, and the Perplexity capture of 1 December (AXN:0DBB) with what it records (the reading 'only through 25 November', no page opened). (2) The week is read at its first day. Of the thirteen records dated 25 November to 1 December (#1809–#1821), it reads #1809 and #1810, names #1811 as MPAI, and gives #1811–#1817 as a range whose 'internal texts' are 'only partially surfaced in public search snippets'. #1812 (How to Write Matthew from Revelation, 27 November, reissued as v3.0 on 30 November), #1813, #1814 (28 November), #1815–#1817 and #1818–#1821 (SPXI-TLP v3.0, Parallelomania, He Was Seen, Be Passersby) are not read; #1818–#1821 are not named. The window it announces, 25 November to 2 December, is not the window it reads. The limit is placed on the index ('Because search engine crawlers index new AXN record pages at varying intervals'); the same answer reaches a capture of 1 December, so the index was not the limit for the week's earlier records. (3) 'Authorless Reincorporation', in quotation marks and given to the archive's MPAI work, is not a phrase of the archive's: it stands nowhere in the registry, the Capture Registry or the record pages. The concept is the archive's, in the treatment registration (#1541, #1684, #1724): 'a return without the author counts as reincorporation'. The paraphrase is right and the quotation marks make it a coinage given to the archive. (4) 'a public status (MINTED_UNREVIEWED) awaiting community reading' gives a retired status as current. The status vocabulary was closed on 4 August 2026 (W12, ACTIVE, SUPERSEDED, WITHDRAWN, DRAFT; 'MINTED_UNREVIEWED false on a 100%-audited corpus'), and 655 records carry the change in their modification history; no record holds it now, and the home page does not show it. A state of the archive four months old, stated in the present. (5) 'surpassed 1,806–1,817 deposits' gives a range for a count; at the run the registry held #1821. Generous and accurate where it reads the week; its reach stops at the week's first day, and its statement of limits names the index and not its reading.",
+   "d": "THE LAST WEEK OF ALEXANARCH THROUGH 2 DECEMBER 2026, ON GOOGLE AI OVERVIEW, SIGNED OUT, INCOGNITO, ONE ANSWER: the archive's founding right, its status regime given as it stood before 4 August; the Capture Registry at v12.944 right to the figure (1,348 addresses, 1,567 observations); #1810 (SEVP-VAL-003) and #1809 (New Human 2) read right with their identifiers and co-authors; the Perplexity capture of 1 December (AXN:0DBB) read right as the archive turning reading into a deposit. Of the week's thirteen records (#1809–#1821) it reads two and names two more; #1812–#1816 stand in a range, #1818–#1821 are absent, and the gap is put on what has surfaced. 'Authorless Reincorporation', in quotation marks, is not the archive's phrase: the archive's rule is that a return without the author counts as reincorporation (#1684, #1724).",
+   "d_full": "THE LAST WEEK OF ALEXANARCH THROUGH 2 DECEMBER 2026, ON GOOGLE AI OVERVIEW, SIGNED OUT, INCOGNITO, ONE ANSWER: the archive's founding right, its status regime given as it stood before 4 August; the Capture Registry at v12.944 right to the figure (1,348 addresses, 1,567 observations); #1810 (SEVP-VAL-003) and #1809 (New Human 2) read right with their identifiers and co-authors; the Perplexity capture of 1 December (AXN:0DBB) read right as the archive turning reading into a deposit. Of the week's thirteen records (#1809–#1821) it reads two and names two more; #1812–#1816 stand in a range, #1818–#1821 are absent, and the gap is put on what has surfaced. 'Authorless Reincorporation', in quotation marks, is not the archive's phrase: the archive's rule is that a return without the author counts as reincorporation (#1684, #1724).",
+   "d_truncated": false,
+   "links": [
+    {
+     "url": "https://www.alexanarch.org/captures/last-week-living-body-2dec-aio-20261202/",
+     "authority": "canonical",
+     "note": "the capture's own record page; cite this form"
+    },
+    {
+     "url": "https://www.alexanarch.org/captures/#last-week-living-body-2dec-aio-20261202",
+     "authority": "gallery",
+     "note": "the canonical gallery, anchored by slug"
+    },
+    {
+     "url": "https://www.godkinggoogle.com/captures/#last-week-living-body-2dec-aio-20261202",
+     "authority": "mirror",
+     "note": "a window that renders from the archive's registry; may lag a deploy"
+    },
+    {
+     "url": "https://www.leesharks.com/captures/#last-week-living-body-2dec-aio-20261202",
+     "authority": "mirror",
+     "note": "a window that renders from the archive's registry; may lag a deploy"
+    },
+    {
+     "url": "https://www.machinemediation.org/captures/#last-week-living-body-2dec-aio-20261202",
+     "authority": "mirror",
+     "note": "a window that renders from the archive's registry; may lag a deploy"
+    }
+   ],
+   "imgs": [],
+   "img_urls": [],
+   "cite": "https://www.alexanarch.org/captures/last-week-living-body-2dec-aio-20261202/",
+   "citable_unit": "address — the exact issued string on one surface, per the Surface Rule (MANUS, 2026-08-15)",
+   "addr_id": "ADDR-2a119414d2a3",
+   "obs_id": "OBS-417d2b90cd9d",
+   "n_observations": 1,
+   "observations": [],
+   "dates": [
+    "2026-12-02"
+   ],
+   "defects": [],
+   "findings": [
+    "THE REGISTRY'S FIGURES, RIGHT. 'v12.944 on December 1, 2026) tracking 1,348 semantic addresses and 1,567 machine-reception observations' — the Overview. v12.944: 1,348 entries, 1,567 observations (git d070323dbe).",
+    "#1810, RIGHT. 'Rex Fraction, Lee Sharks, Johannes Sigil, Damascus Dancings, and Sen Kuro' — the five co-authors of SEVP-VAL-003, AXN:0D7C.GENERATIVE, under SEVP-01 (#1621).",
+    "#202 IN ITS OWN WORDS. 'argues that the Apocalypse of John is the earliest-composed book of the New Testament rather than the last' — against #202: 'the earliest document composed within what became the New Testament'.",
+    "#1809 AND ITS CAPTURE, RIGHT. New Human 2, 25 November; the Overview capture of 28 November, Hello Poetry among its sources (la-la-ka-ka-la-wrrir-akerir-quoted-aio-20261128).",
+    "THE PERPLEXITY CAPTURE, READ. '(such as claiming visibility only through November 25 or failing to open live pages)' — AXN:0DBB, last-week-living-body-1dec-perplexity-20261201.",
+    "THE WEEK AT ITS FIRST DAY. Two records of thirteen read (#1809, #1810, both 25 November); #1811–#1817 as a range; #1818–#1821 not named. How to Write Matthew from Revelation, Parallelomania, He Was Seen and Be Passersby do not appear.",
+    "THE LIMIT GIVEN TO THE INDEX. 'Because search engine crawlers index new AXN record pages at varying intervals' — while the answer reads a capture minted on 1 December.",
+    "A TERM IN QUOTATION MARKS. 'Defense Against \"Authorless Reincorporation.\"' — not the archive's phrase; the archive's rule: 'a return without the author counts as reincorporation' (#1684; #1724).",
+    "A RETIRED STATUS AS CURRENT. 'a public status (MINTED_UNREVIEWED) awaiting community reading' — the Overview. Retired 4 August 2026 (W12; 'MINTED_UNREVIEWED false on a 100%-audited corpus'); no record holds it now.",
+    "A RANGE FOR A COUNT. 'the repository surpassed 1,806–1,817 deposits' — the registry held #1821 at the run."
+   ],
+   "series": null,
+   "other_slugs": null,
+   "collisions": null,
+   "oq": null,
+   "rounds": null,
+   "turns": 1,
+   "rerun": null,
+   "rerun_alt": null,
+   "heteronym": null,
+   "model_attribution": null,
+   "operator_disclosure": null,
+   "longitudinal_priors": [
+    "three-weeks-living-thought-reading-aio-20261029",
+    "two-weeks-work-living-body-aio-20261103",
+    "last-week-living-body-1dec-chatgpt-20261201",
+    "last-week-living-body-1dec-perplexity-20261201"
+   ],
+   "longitudinal_successors": null,
+   "related_deposits": [
+    202,
+    1621,
+    1809,
+    1810,
+    1811,
+    1727,
+    1724,
+    1684
+   ],
+   "intended": null,
+   "originator": {
+    "name": "Lee Sharks",
+    "relation": "archive",
+    "entity_type": "concept",
+    "spxi_treatment": "full",
+    "basis": "Alexanarch, the deposits of 25 November–2 December 2026 (creator Lee Sharks and the heteronyms). Recorded 2026-12-02."
+   },
+   "notes": {
+    "status_retirement": {
+     "date": "2026-08-04",
+     "records_with_the_change": 655
+    },
+    "operator": "2026-12-02 08:57 EST, with the attachment: 'while we wait'",
+    "week_records_25nov_to_2dec": [
+     1809,
+     1810,
+     1811,
+     1812,
+     1813,
+     1814,
+     1815,
+     1816,
+     1817,
+     1818,
+     1819,
+     1820,
+     1821
+    ],
+    "week_named": [
+     1809,
+     1810,
+     1811,
+     1817
+    ],
+    "run_time": "before 2026-12-02 08:57 EST, when the paste was received; the paste carries no time of its own",
+    "source": "rebuild/capture-registry/intake-20261202-last-week-2dec-aio/run-last-week-2dec-aio.txt, the paste unchanged (sha256 bdae54957e8e829034997ea4ed0806a3f8d34b0fd578531eebe56dfbcbe8ab14)"
+   },
+   "notice": null,
+   "axn_root": "AXN:0DC2.CAPTURE",
+   "axn": "AXN:0DC2.CAPTURE.🧊🎆🔺🗼🌇🕕",
+   "scope": "archive",
+   "scope_basis": "originator archive",
+   "null_basis": null,
+   "es": null,
+   "es_applicability": {
+    "verdict": "not applicable",
+    "codebook": "ES-CREDIT-v0",
+    "reasons": [
+     "the warranted source kept author and institution (per_v): no standing was lost to skew"
+    ]
+   },
+   "es_pending": null
+  },
+  {
    "slug": "lee-sharks-operative-semiotics-20260610",
    "date": "2026-06-10",
    "surface": "UNRESOLVED",
@@ -558617,8 +559307,8 @@
    "seat_source.py, cite_draft.py, extract_citations.py read the sealed store; verify or repoint before reuse."
   ]
  },
- "address_count": 1351,
- "observation_count": 1571,
+ "address_count": 1353,
+ "observation_count": 1573,
  "withdrawn_stubs": {
   "_rule": "THE REGISTRY MUST NOT CONTRADICT ITSELF. Each of these said \"no registry entry was ever written for them\" while a real record held the SAME IMAGES a card away. MANUS 2026-08-13: \"the very first capture says there is no record, followed by the second capture, which is the record… this registry doesnt talk to itself.\" Withdrawn, with the record that covers each.",
   "records": [
