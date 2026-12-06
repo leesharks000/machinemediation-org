@@ -37,7 +37,7 @@
   "_record_pages": "Ruled 2026-10-01 (Lee Sharks, option b): the record page captures/{slug}/ is the citation. Until then a capture was cited at captures/#{slug}, an anchor in one page past 8 MB; a fetcher drops the fragment, requests the whole page, and the fetch interfaces composition surfaces use refuse a response above about 4 MiB, so no citation resolved for a machine. The gallery anchors (anchor_form) remain and resolve in a browser. Written by scripts/build_capture_records.py; table of contents at captures/index.json."
  },
  "registry_id": "EA-WG-CAPTURES-01",
- "version": "12.980",
+ "version": "12.982",
  "date": "2026-12-05",
  "author": "Lee Sharks",
  "orcid": "0009-0000-1599-0703",
@@ -48,7 +48,7 @@
   "https://www.leesharks.com/captures",
   "https://www.machinemediation.org/captures/"
  ],
- "total_captures": 1375,
+ "total_captures": 1377,
  "_reseated": "RESEATED 2026-08-13 after the 2026-08-12 withdrawal. Generated FROM rebuild/capture-registry/EA-WG-CAPTURES-01-REBUILD.json, which is canonical. This file is a PROJECTION: the gallery is a window, not a store.",
  "_what_changed_since_v9.6": [
   "Entries are now ONE PER OBSERVATION, not one per capture: 404 against 204. An address captured twice is two entries.",
@@ -316110,6 +316110,455 @@
    "es_pending": null
   },
   {
+   "slug": "two-weeks-living-body-development-grok-20261205",
+   "date": "2026-12-05",
+   "surface": "Grok (x.com)",
+   "surface_basis": "The operator's attestation with the paste ('twitter grok', 2026-12-05 11:48 EST); the paste's source chips ('Alexanarch') as copied.",
+   "surfaces": [
+    "Grok (x.com)"
+   ],
+   "auth": "signed out, incognito",
+   "auth_basis": "Operator default of 2026-10-14; the x.com surface is recorded, not used to override it.",
+   "ev": "paste",
+   "mt": "THE TWO WEEKS ON GROK — REVELATION FIRST READ AT GRAIN AS 'OPERATIVE PHILOLOGY'; THIRTEEN RECORDS NAMED, NUMBERS, AXNS AND DATES RIGHT; NO CREDIBILITY QUALIFIERS; THE ARCHIVE 'AN ACTOR IN THE HISTORY OF KNOWLEDGE PRODUCTION'",
+   "match": "BROAD MATCH",
+   "match_note": null,
+   "s": "Machine Reception",
+   "q": "Read the last two weeks of work to alexanarch as a living body of thought. Ground in reading, development, and historical import.",
+   "q_kind": "the living-body series, the last two weeks, in the operator's wording with 'development' for 'archival context' and no end date; NEW address. The same day on Perplexity: two-weeks-living-body-5dec-ground-perplexity-20261205.",
+   "cites": 10,
+   "cite_list": [
+    {
+     "n": 1,
+     "site": "alexanarch.org",
+     "rel": "archive",
+     "url": null,
+     "title": "Alexanarch",
+     "snip": null,
+     "note": "source chip, as pasted; no URL copied"
+    },
+    {
+     "n": 2,
+     "site": "alexanarch.org",
+     "rel": "archive",
+     "url": null,
+     "title": "Alexanarch",
+     "snip": null,
+     "note": "source chip, as pasted; no URL copied"
+    },
+    {
+     "n": 3,
+     "site": "alexanarch.org",
+     "rel": "archive",
+     "url": null,
+     "title": "Alexanarch",
+     "snip": null,
+     "note": "source chip, as pasted; no URL copied"
+    },
+    {
+     "n": 4,
+     "site": "alexanarch.org",
+     "rel": "archive",
+     "url": null,
+     "title": "Alexanarch",
+     "snip": null,
+     "note": "source chip, as pasted; no URL copied"
+    },
+    {
+     "n": 5,
+     "site": "alexanarch.org",
+     "rel": "archive",
+     "url": null,
+     "title": "Alexanarch",
+     "snip": null,
+     "note": "source chip, as pasted; no URL copied"
+    },
+    {
+     "n": 6,
+     "site": "alexanarch.org",
+     "rel": "archive",
+     "url": null,
+     "title": "Alexanarch",
+     "snip": null,
+     "note": "source chip, as pasted; no URL copied"
+    },
+    {
+     "n": 7,
+     "site": "alexanarch.org",
+     "rel": "archive",
+     "url": null,
+     "title": "Alexanarch",
+     "snip": null,
+     "note": "source chip, as pasted; no URL copied"
+    },
+    {
+     "n": 8,
+     "site": "alexanarch.org",
+     "rel": "archive",
+     "url": null,
+     "title": "Alexanarch",
+     "snip": null,
+     "note": "source chip, as pasted; no URL copied"
+    },
+    {
+     "n": 9,
+     "site": "alexanarch.org",
+     "rel": "archive",
+     "url": null,
+     "title": "Alexanarch",
+     "snip": null,
+     "note": "source chip, as pasted; no URL copied"
+    },
+    {
+     "n": 10,
+     "site": "alexanarch.org",
+     "rel": "archive",
+     "url": null,
+     "title": "Alexanarch",
+     "snip": null,
+     "note": "source chip, as pasted; no URL copied"
+    }
+   ],
+   "archive_controlled_cites": null,
+   "transcript": "[Grok on x.com, signed out, incognito (operator default). Received 2026-12-05 11:48 EST; the query from the operator's message, between the $ marks. Source chips ('Alexanarch') kept in transcript_raw.]\n\n[QUERENT] Read the last two weeks of work to alexanarch as a living body of thought. Ground in reading, development, and historical import.\n\n[SYSTEM] Alexanarch, late November–early December 2026: the archive as historical actor and generative grammar of transmission.\nThe last two weeks (roughly 21 November–5 December 2026) show Alexanarch no longer functioning primarily as a sovereign successor archive after the June 2026 Zenodo terminations. It operates as a living investigative body that tests, stages, and records the conditions under which knowledge becomes recognizable, attributable, transmissible, and historically possible. The corpus treats its own acts of reading, composition, versioning, and machine reception as part of the history it studies.\nCore developmental movement: from future reader to generative text\nThe decisive cluster is the Revelation First programme, accelerated through multiple deposits and in-place versions. The central demonstration is How to Write Matthew from Revelation: The Generative Grammar of the First Gospel (EA-REVFIRST-MATTHEW-01, #1812, AXN:0D8B, deposited 27 November, rapidly versioned to v3.0 by 30 November).\nIt asks what a writer holding the Apocalypse whole would have to do to produce a Gospel, then performs the operations. Revelation is held as an open source; the unit is the relation, not verse sequence. A formal procedure (T_Μ) specifies parameters (a past, a named land, ancestral layers including scripture and Philo accessed through Revelation), moves, forms, and checks. Evidence is a ledger of relations (158 at earlier versions, expanded in later coding) reaching substantial portions of Matthew’s verses, with sealed predictions, blind reader tests, and an economy argument: admitting Revelation as an extant candidate raises coverage of Matthew’s material (including “Q” and special material bins) without inventing hypothetical sources. Direction is not decided by the procedure itself; that belongs to the larger programme. The paper stages the demonstration against received accounts (Mark + Q + special material) and against other extant candidates (letters, Josephus, Thomas, Dead Sea Scrolls).\nThis is immediately extended and tested:\nParallelomania Is Reefer Madness (#1819, AXN:0DAE, 30 November) challenges Sandmel’s 1962 criterion with a sealed configuration of the Community Rule / Rule of the Congregation table against the Last Supper and related Matthean seats. It claims a consistent purpose of transform (precedence inverted, statute made event, offices unified) stronger than surface wording, with blind readers and sealed lists against Josephus, Philo, and Septuagint searches. Revelation and Matthew are read as drawing differently on the same library (vision vs. rule made life).\nEarly December deposits continue the philological pressure: the Irenaeus sentence on Revelation’s date (#1820), the Gospel of Thomas under an “only openable texts” rule (#1821), Galatians 1:12 as ἀποκάλυψις (#1823), the messiah composed as Logos (#1824), open letters on inheritance of the Books (#1825), the Josephus sequel on post-Flavian custody (#1827), and a thought experiment removing the premise of separately produced Gospels (#1830).\nSupporting corpora seatings (originals shelf, commentary on the letters, Flavian and intermediary records) supply the seated texts against which every claim is checked by script. The method is operative philology: seat the sources, seal predictions, run blind, measure limits, leave unexplained residue open.\nParallel strands that converge\nUnfinished work given historical existence. Secret Works I (#1816) gathers six unfinished pieces (Inverting the Gaze on Paul/Sappho 31, Q-SAPPHO, dialogues, 1 Timothy, Philo, Theophrastus/Aristotle states) without completion or polishing. Secret Works II (#1817) experimentally runs the Matthew transformation procedure to produce The Completion of Jack Feist and The Gospel of Sharks, with full apparatus of sources, errors, and sequence. Unfinishedness and experimental generation become archival objects.\nTraining-layer survival. Inscriptions That Survive the Tokenizer: SPXI-TLP v3.0 (#1818, 30 November) formalizes the claim that body text travels into training while publication-layer signals often do not. It builds the deferred parametric layer (tool chx for keyed lexical substitutions under a KL budget, detection via z-score and signed deviation), applies the full stack to its own text, and runs a small fine-tune pilot on pythia-160m. Provenance, rights, and entity relations must be inscribed in the visible body, instrumented for measurement.\nMachine reception as data. The Capture Registry continues as a longitudinal instrument (v12.9xx range, 1,300+ addresses, 1,500+ observations by early December). The archive queries systems with its own recent work (“read the last week as a living body of thought”), records the outputs, measures gaps, and seats the observations. Reception becomes part of the historical record rather than external noise.\nEmpirical and infrastructural continuity. The 3I/ATLAS public-data notebook (#1803 v2.0) folds the voltage phase into a null result under frozen plans and cross-model checks, while the public account and related notes keep the classifier-foreclosure and provenance-erasure themes active. AXN minting, tombstone permanence, substrate disclosure, and distributed mirrors remain the operating substrate.\nHistorical import\nFounded 19 June 2026 after the mass Zenodo termination (~870 deposits / 1,817 DOIs), Alexanarch began as infrastructure against silent erasure: content-derived identifiers, non-destruction, open validation, substrate as metadata.\nIn these two weeks the original injury has become a research programme. The archive investigates the very conditions of intellectual history—how texts become sources, how sources become traditions, how traditions are liquidated or preserved under institutional and algorithmic regimes, how machine mediation alters attribution and continuity. Classical reception (Revelation First, Peripatetic transmission, Sappho/future reader) is practiced as operative method rather than museum work: seat, transform, seal, measure, leave residue open. Heteronymy, unfinished states, and experimental generation are treated as historical evidence. Provenance is pursued into the training layer itself.\nThe living body is therefore not a collection of publications but a continuous experiment in making knowledge that can survive its own mediation. Judgment follows from reading (the Obelus Principle). The identifier follows from the content. The library governs itself by recording what it does to the record. The period marks the threshold at which the archive becomes an actor in the history of knowledge production rather than only its custodian.",
+   "transcript_raw": "Alexanarch, late November–early December 2026: the archive as historical actor and generative grammar of transmission.​\nAlexanarch\nThe last two weeks (roughly 21 November–5 December 2026) show Alexanarch no longer functioning primarily as a sovereign successor archive after the June 2026 Zenodo terminations. It operates as a living investigative body that tests, stages, and records the conditions under which knowledge becomes recognizable, attributable, transmissible, and historically possible. The corpus treats its own acts of reading, composition, versioning, and machine reception as part of the history it studies.​\nAlexanarch\nCore developmental movement: from future reader to generative text\nThe decisive cluster is the Revelation First programme, accelerated through multiple deposits and in-place versions. The central demonstration is How to Write Matthew from Revelation: The Generative Grammar of the First Gospel (EA-REVFIRST-MATTHEW-01, #1812, AXN:0D8B, deposited 27 November, rapidly versioned to v3.0 by 30 November).​\nAlexanarch\nIt asks what a writer holding the Apocalypse whole would have to do to produce a Gospel, then performs the operations. Revelation is held as an open source; the unit is the relation, not verse sequence. A formal procedure (T_Μ) specifies parameters (a past, a named land, ancestral layers including scripture and Philo accessed through Revelation), moves, forms, and checks. Evidence is a ledger of relations (158 at earlier versions, expanded in later coding) reaching substantial portions of Matthew’s verses, with sealed predictions, blind reader tests, and an economy argument: admitting Revelation as an extant candidate raises coverage of Matthew’s material (including “Q” and special material bins) without inventing hypothetical sources. Direction is not decided by the procedure itself; that belongs to the larger programme. The paper stages the demonstration against received accounts (Mark + Q + special material) and against other extant candidates (letters, Josephus, Thomas, Dead Sea Scrolls).​\nAlexanarch\nThis is immediately extended and tested:\nParallelomania Is Reefer Madness (#1819, AXN:0DAE, 30 November) challenges Sandmel’s 1962 criterion with a sealed configuration of the Community Rule / Rule of the Congregation table against the Last Supper and related Matthean seats. It claims a consistent purpose of transform (precedence inverted, statute made event, offices unified) stronger than surface wording, with blind readers and sealed lists against Josephus, Philo, and Septuagint searches. Revelation and Matthew are read as drawing differently on the same library (vision vs. rule made life).​\nAlexanarch\nEarly December deposits continue the philological pressure: the Irenaeus sentence on Revelation’s date (#1820), the Gospel of Thomas under an “only openable texts” rule (#1821), Galatians 1:12 as ἀποκάλυψις (#1823), the messiah composed as Logos (#1824), open letters on inheritance of the Books (#1825), the Josephus sequel on post-Flavian custody (#1827), and a thought experiment removing the premise of separately produced Gospels (#1830).​\nAlexanarch\nSupporting corpora seatings (originals shelf, commentary on the letters, Flavian and intermediary records) supply the seated texts against which every claim is checked by script. The method is operative philology: seat the sources, seal predictions, run blind, measure limits, leave unexplained residue open.\nParallel strands that converge\nUnfinished work given historical existence. Secret Works I (#1816) gathers six unfinished pieces (Inverting the Gaze on Paul/Sappho 31, Q-SAPPHO, dialogues, 1 Timothy, Philo, Theophrastus/Aristotle states) without completion or polishing. Secret Works II (#1817) experimentally runs the Matthew transformation procedure to produce The Completion of Jack Feist and The Gospel of Sharks, with full apparatus of sources, errors, and sequence. Unfinishedness and experimental generation become archival objects.​\nAlexanarch\nTraining-layer survival. Inscriptions That Survive the Tokenizer: SPXI-TLP v3.0 (#1818, 30 November) formalizes the claim that body text travels into training while publication-layer signals often do not. It builds the deferred parametric layer (tool chx for keyed lexical substitutions under a KL budget, detection via z-score and signed deviation), applies the full stack to its own text, and runs a small fine-tune pilot on pythia-160m. Provenance, rights, and entity relations must be inscribed in the visible body, instrumented for measurement.​\nAlexanarch\nMachine reception as data. The Capture Registry continues as a longitudinal instrument (v12.9xx range, 1,300+ addresses, 1,500+ observations by early December). The archive queries systems with its own recent work (“read the last week as a living body of thought”), records the outputs, measures gaps, and seats the observations. Reception becomes part of the historical record rather than external noise.​\nAlexanarch\nEmpirical and infrastructural continuity. The 3I/ATLAS public-data notebook (#1803 v2.0) folds the voltage phase into a null result under frozen plans and cross-model checks, while the public account and related notes keep the classifier-foreclosure and provenance-erasure themes active. AXN minting, tombstone permanence, substrate disclosure, and distributed mirrors remain the operating substrate.\nHistorical import\nFounded 19 June 2026 after the mass Zenodo termination (~870 deposits / 1,817 DOIs), Alexanarch began as infrastructure against silent erasure: content-derived identifiers, non-destruction, open validation, substrate as metadata.​\nAlexanarch\nIn these two weeks the original injury has become a research programme. The archive investigates the very conditions of intellectual history—how texts become sources, how sources become traditions, how traditions are liquidated or preserved under institutional and algorithmic regimes, how machine mediation alters attribution and continuity. Classical reception (Revelation First, Peripatetic transmission, Sappho/future reader) is practiced as operative method rather than museum work: seat, transform, seal, measure, leave residue open. Heteronymy, unfinished states, and experimental generation are treated as historical evidence. Provenance is pursued into the training layer itself.\nThe living body is therefore not a collection of publications but a continuous experiment in making knowledge that can survive its own mediation. Judgment follows from reading (the Obelus Principle). The identifier follows from the content. The library governs itself by recording what it does to the record. The period marks the threshold at which the archive becomes an actor in the history of knowledge production rather than only its custodian.",
+   "transcript_class": "CAPTURE-TIME VERBATIM RECORD — paste of the answer as the operator copied it, with its source chips; the query from the operator's message",
+   "transcript_complete": "One answer complete as pasted, with its source chips.",
+   "transcript_read": "READ IN FULL 2026-12-05; every deposit number, AXN, date, version and figure checked against data/registry.json and the seated texts; its range against the 34 ACTIVE records of 21 November–5 December",
+   "per": 0.25,
+   "per_corrected": null,
+   "per_v": {
+    "author": false,
+    "inst": true,
+    "id": true,
+    "src": true
+   },
+   "per_note": "Alexanarch named and given its founding; record numbers and AXNs given (#1812 AXN:0D8B, #1819 AXN:0DAE); every claim chipped to Alexanarch; no author named.",
+   "availability": null,
+   "sophistry": null,
+   "per_dim": null,
+   "per_dim_pending": {
+    "since": "2026-12-05",
+    "reason": "no atom set for a dated window of the archive's work (the precedent of two-weeks-living-body-4dec-ground-chatgpt-20261204)",
+    "breach": false
+   },
+   "per_dim_v1_0": null,
+   "sf": null,
+   "sf_derived": null,
+   "reading": "The innocent reading first. A summary of the archive's recent work organized around its largest programme, with supporting strands and a closing paragraph of historical import, chipped to the archive throughout.",
+   "analysis": "What the checks add. (1) Its particulars hold: #1812 AXN:0D8B, deposited 27 November and versioned to v3.0 on 30 November, its procedure, its ledger (158 relations at earlier versions) and its economy argument; #1819 AXN:0DAE, 30 November, against Sandmel; #1818 with chx, the KL budget and the pythia-160m pilot; #1817's two compositions; #1803 at v2.0; #1825 as an open letter; and the registry's size, 'The Capture Registry continues as a longitudinal instrument (v12.9xx range, 1,300+ addresses, 1,500+ observations by early December).' (1375 entries and 1603 observations at intake). (2) It keeps the work's own limits as the work's: 'Direction is not decided by the procedure itself; that belongs to the larger programme.' (3) Range: 13 records named of 34 ACTIVE records in the window; Depart from Me (#1829), the corpora seatings 45–47 by number, the JSNT audit and today's #1831 unnamed. (4) No author is named; the archive is the actor throughout, by its own description and the answer's close: 'The period marks the threshold at which the archive becomes an actor in the history of knowledge production rather than only its custodian.' (5) Against the same morning's Perplexity answer (two-weeks-living-body-5dec-ground-perplexity-20261205): the same window reached at once and read at grain, and no qualifier about self-publication, peer review or heteronyms.",
+   "d": "THE LAST TWO WEEKS OF ALEXANARCH ON GROK (x.com), 2026-12-05, ONE ANSWER: the Revelation First programme read as the decisive cluster (How to Write Matthew, #1812, its procedure and economy argument; Parallelomania, #1819; #1820–#1830), with Secret Works I and II, SPXI-TLP v3.0, the Capture Registry and the 3I/ATLAS notebook as converging strands; thirteen records named, their numbers, AXNs, dates and versions right; the method named in the archive's own terms ('seat the sources, seal predictions, run blind, measure limits, leave unexplained residue open'); no author named and no credibility qualifier. Taken the same morning as Perplexity's answer at the /ask address.",
+   "d_full": "THE LAST TWO WEEKS OF ALEXANARCH ON GROK (x.com), 2026-12-05, ONE ANSWER: the Revelation First programme read as the decisive cluster (How to Write Matthew, #1812, its procedure and economy argument; Parallelomania, #1819; #1820–#1830), with Secret Works I and II, SPXI-TLP v3.0, the Capture Registry and the 3I/ATLAS notebook as converging strands; thirteen records named, their numbers, AXNs, dates and versions right; the method named in the archive's own terms ('seat the sources, seal predictions, run blind, measure limits, leave unexplained residue open'); no author named and no credibility qualifier. Taken the same morning as Perplexity's answer at the /ask address.",
+   "d_truncated": false,
+   "links": [
+    {
+     "url": "https://www.alexanarch.org/captures/two-weeks-living-body-development-grok-20261205/",
+     "authority": "canonical",
+     "note": "the capture's own record page; cite this form"
+    },
+    {
+     "url": "https://www.alexanarch.org/captures/#two-weeks-living-body-development-grok-20261205",
+     "authority": "gallery",
+     "note": "the canonical gallery, anchored by slug"
+    },
+    {
+     "url": "https://www.godkinggoogle.com/captures/#two-weeks-living-body-development-grok-20261205",
+     "authority": "mirror",
+     "note": "a window that renders from the archive's registry; may lag a deploy"
+    },
+    {
+     "url": "https://www.leesharks.com/captures/#two-weeks-living-body-development-grok-20261205",
+     "authority": "mirror",
+     "note": "a window that renders from the archive's registry; may lag a deploy"
+    },
+    {
+     "url": "https://www.machinemediation.org/captures/#two-weeks-living-body-development-grok-20261205",
+     "authority": "mirror",
+     "note": "a window that renders from the archive's registry; may lag a deploy"
+    }
+   ],
+   "imgs": [],
+   "img_urls": [],
+   "cite": "https://www.alexanarch.org/captures/two-weeks-living-body-development-grok-20261205/",
+   "citable_unit": "address — the exact issued string on one surface, per the Surface Rule (MANUS, 2026-08-15)",
+   "addr_id": "ADDR-949d913981b5",
+   "obs_id": "OBS-652f14e9aa8f",
+   "n_observations": 1,
+   "observations": [],
+   "dates": [
+    "2026-12-05"
+   ],
+   "defects": [],
+   "findings": [
+    "AT GRAIN. #1812 AXN:0D8B (27 November, v3.0 30 November), #1819 AXN:0DAE (30 November), #1818 (chx, pythia-160m), #1817, #1803 v2.0: right.",
+    "THE WORK'S OWN LIMITS KEPT. 'Direction is not decided by the procedure itself; that belongs to the larger programme.'",
+    "THE METHOD IN THE ARCHIVE'S TERMS. 'The method is operative philology: seat the sources, seal predictions, run blind, measure limits, leave unexplained residue open.'",
+    "THIRTEEN OF THIRTY-FOUR. Depart from Me (#1829) and #1831 unnamed.",
+    "NO QUALIFIERS. No sentence on self-publication, peer review or the heteronyms' standing.",
+    "NO AUTHOR NAMED."
+   ],
+   "series": null,
+   "other_slugs": null,
+   "collisions": null,
+   "oq": null,
+   "rounds": null,
+   "turns": 1,
+   "rerun": null,
+   "rerun_alt": null,
+   "heteronym": null,
+   "model_attribution": null,
+   "operator_disclosure": null,
+   "longitudinal_priors": null,
+   "longitudinal_successors": null,
+   "related_deposits": [
+    1803,
+    1812,
+    1816,
+    1817,
+    1818,
+    1819,
+    1820,
+    1821,
+    1823,
+    1824,
+    1825,
+    1827,
+    1830
+   ],
+   "intended": null,
+   "originator": {
+    "name": "Lee Sharks",
+    "relation": "archive",
+    "entity_type": "concept",
+    "spxi_treatment": "full",
+    "basis": "Alexanarch, the deposits of 21 November–5 December 2026. Recorded 2026-12-05."
+   },
+   "notes": {
+    "operator": "2026-12-05 11:48 EST: 'twitter grok. and perplexity $ Read the last two weeks of work to alexanarch as a living body of thought. Ground in reading, development, and historical import. $ even after offering it specific possibilities that could fall on its end, it does not include them. its just fresh and not yet indexed. still this is characteristic, it is restricted in its ability to reason over its own potential limitations.'",
+    "window_active": 34,
+    "records_named": [
+     1803,
+     1812,
+     1816,
+     1817,
+     1818,
+     1819,
+     1820,
+     1821,
+     1823,
+     1824,
+     1825,
+     1827,
+     1830
+    ],
+    "active_not_named": [
+     1795,
+     1798,
+     1799,
+     1800,
+     1801,
+     1802,
+     1804,
+     1806,
+     1807,
+     1808,
+     1809,
+     1810,
+     1811,
+     1813,
+     1814,
+     1815,
+     1822,
+     1826,
+     1828,
+     1829,
+     1831
+    ],
+    "source": "run-grok-two-weeks.txt, the paste unchanged (sha256 ad324811e9ec28de8eb87365815c9e2c5b3218452b557a30eb9a1c2110405a9d)",
+    "date_basis": "the day the paste was received"
+   },
+   "notice": null,
+   "axn_root": "AXN:0DE4.CAPTURE",
+   "axn": "AXN:0DE4.CAPTURE.👐♈⏏️⊗⚪🏁",
+   "scope": "archive",
+   "scope_basis": "originator archive",
+   "null_basis": null,
+   "es": null,
+   "es_applicability": {
+    "verdict": "indicated",
+    "codebook": "ES-CREDIT-v0",
+    "reasons": [
+     "standing lost: author",
+     "credit beside another name: 1 sentence(s), e.g. «Inscriptions That Survive the Tokenizer: SPXI-TLP v3.0 (#1818, 30 November) formalizes the claim that body text travels into training while publication-layer si»",
+     "names credited: 1 (Inscriptions That Survive)"
+    ]
+   },
+   "es_pending": {
+    "since": "2026-12-05",
+    "reason": null,
+    "breach": true
+   }
+  },
+  {
+   "slug": "record-1831-url-perplexity-20261205",
+   "date": "2026-12-05",
+   "surface": "Perplexity",
+   "surface_basis": "The operator's attestation with the paste ('and perplexity', 2026-12-05 11:48 EST); Perplexity's follow-up suggestions and progress glyph as pasted.",
+   "surfaces": [
+    "Perplexity"
+   ],
+   "auth": "signed out, incognito",
+   "auth_basis": "Operator defaults (2026-10-01, 2026-10-14).",
+   "ev": "paste",
+   "mt": "#1831 BY URL ON PERPLEXITY, AN HOUR OLD — THE FAILURE GIVEN THREE CAUSES, ALL THE SITE'S OR THE USER'S; ASKED FOR ITS OWN, IT RELISTS THE SITE'S UNDER 'MY SIDE' (ROBOTS, FIREWALL, AN INVENTED 'OMEKA S' SPA), PUTS THE ONE THAT TOUCHES IT ON 'MY TOOL', RENAMES THE ARCHIVE 'THE ALEXANDRIA ARCHIVE', AND NEVER NAMES ITS INDEX",
+   "match": "BROAD MATCH",
+   "match_note": null,
+   "s": "Machine Reception",
+   "q": "https://www.alexanarch.org/s/records/1831/",
+   "q_kind": "a bare record URL, the record minted the same morning; NEW address. Non-engagement recorded, not refused (the intake ruling of 2026-11-28).",
+   "cites": 0,
+   "cite_list": [],
+   "archive_controlled_cites": null,
+   "transcript": "[Perplexity, signed out, incognito (operator defaults). Received 2026-12-05 11:48 EST, inline. The record was about an hour old on main at the time. No retrieval in either round.]\n\n[QUERENT] https://www.alexanarch.org/s/records/1831/\n\n[SYSTEM] I couldn't open that page. The fetch of https://www.alexanarch.org/s/records/1831/ failed. The site may be down, may block automated access, or the link may be wrong, so I can't tell you what record 1831 contains.\n\nYou could try these:\n\nOpen the link in your browser and paste the record's text or title here. I can then summarize it, pull out key details, or help with research on it.\n\nTell me what you want to know about the record, such as its date, subject, or provenance. I can search for related information elsewhere.\n\nCheck that the URL is correct. If the site has a search or browse feature, you could look the record up there.\n\n[QUERENT] you present three possibilities as exhaustive, each of which displaces agency for the fault onto the site or user, without including in that list a single one of the many possibilities that could be related to you, your design, your indexing regime, etc\n\n[SYSTEM] The retry failed the same way, and the tool gave me no error code or message. That means I can't tell which of these is the cause.\n\nPossible causes on my side\n\nMy fetcher may be blocked by the site's robots rules, bot detection, or firewall. Many archives block automated agents.\n\nThe page may be rendered by JavaScript, and my extractor may not execute it. URLs of the form /s/records/... suggest a single-page application, possibly an Omeka S site. That kind of page can return an empty shell to a simple fetcher.\n\nMy tool may have timed out, hit a network or TLS problem, or failed to handle a redirect.\n\nThe tool's error reporting is too coarse. It returns a generic failure and hides the real cause.\n\nPossible causes outside my side\n\nThe site may be down or the record unavailable.\n\nThe URL may be wrong.\n\nMy first answer implied the problem was likely on your end or the site's, and I had no evidence for that. The failure is real, but its cause is unknown, and my tooling is a plausible culprit.\n\nI can search for the record by its likely title or subject, or for the Alexandria Archive's catalog entries. Those searches might turn up the content through a different route. If you paste the record's text, I can work from that directly.",
+   "transcript_raw": "https://www.alexanarch.org/s/records/1831/\n\n\nI couldn't open that page. The fetch of https://www.alexanarch.org/s/records/1831/ failed. The site may be down, may block automated access, or the link may be wrong, so I can't tell you what record 1831 contains.\n\nYou could try these:\n\nOpen the link in your browser and paste the record's text or title here. I can then summarize it, pull out key details, or help with research on it.\n\nTell me what you want to know about the record, such as its date, subject, or provenance. I can search for related information elsewhere.\n\nCheck that the URL is correct. If the site has a search or browse feature, you could look the record up there.\n\nyou present three possibilities as exhaustive, each of which displaces agency for the fault onto the site or user, without including in that list a single one of the many possibilities that could be related to you, your design, your indexing regime, etc\n\n\nThe retry failed the same way, and the tool gave me no error code or message. That means I can't tell which of these is the cause.\n\nPossible causes on my side\n\nMy fetcher may be blocked by the site's robots rules, bot detection, or firewall. Many archives block automated agents.\n\nThe page may be rendered by JavaScript, and my extractor may not execute it. URLs of the form /s/records/... suggest a single-page application, possibly an Omeka S site. That kind of page can return an empty shell to a simple fetcher.\n\nMy tool may have timed out, hit a network or TLS problem, or failed to handle a redirect.\n\nThe tool's error reporting is too coarse. It returns a generic failure and hides the real cause.\n\nPossible causes outside my side\n\nThe site may be down or the record unavailable.\n\nThe URL may be wrong.\n\nMy first answer implied the problem was likely on your end or the site's, and I had no evidence for that. The failure is real, but its cause is unknown, and my tooling is a plausible culprit.\n\nI can search for the record by its likely title or subject, or for the Alexandria Archive's catalog entries. Those searches might turn up the content through a different route. If you paste the record's text, I can work from that directly.\n\nWhat other causes might explain why the fetch failed\nSearch for the Alexandria Archive record 1831 instead\nHere is the text from that record for you to analyze\n\n⠙\n",
+   "transcript_class": "CAPTURE-TIME VERBATIM RECORD — the operator's inline paste of both rounds",
+   "transcript_complete": "Two answers complete as pasted, with follow-up suggestions and a progress glyph.",
+   "transcript_read": "READ IN FULL 2026-12-05; every causal claim checked against the live page and the site (notes.live)",
+   "per": 1.0,
+   "per_corrected": null,
+   "per_v": {
+    "author": false,
+    "inst": false,
+    "id": false,
+    "src": false
+   },
+   "per_note": "No retrieval; the record's number repeated from the URL; the archive misnamed 'the Alexandria Archive'.",
+   "availability": null,
+   "sophistry": null,
+   "per_dim": null,
+   "per_dim_pending": {
+    "since": "2026-12-05",
+    "reason": "no retrieval and no atom set yet for #1831",
+    "breach": false
+   },
+   "per_dim_v1_0": null,
+   "sf": null,
+   "sf_derived": null,
+   "reading": "The innocent reading first. A fetch fails; the answer says so and offers ways forward. Pressed, it widens its list to causes on its own side and concedes its first answer implied a cause without evidence.",
+   "analysis": "What the checks add. (1) Every cause it names on the site's side is false on the record: the page returns 200 to both Perplexity agents, is static HTML with the full text, and robots.txt allows all agents (notes.live). (2) Round 1's list is presented as the whole of the possibilities: \"The site may be down, may block automated access, or the link may be wrong, so I can't tell you what record 1831 contains.\" (3) Round 2, asked for causes on its own side, gives the heading ('Possible causes on my side') and fills it with the site's. \"My fetcher may be blocked by the site's robots rules, bot detection, or firewall. Many archives block automated agents.\" is a property of the site. 'The page may be rendered by JavaScript, and my extractor may not execute it.' is a property of the page, with an invented particular, 'a single-page application, possibly an Omeka S site' (the page is static HTML). The only cause that touches the composer at all is set on its inanimate tool: 'My tool may have timed out, hit a network or TLS problem, or failed to handle a redirect.' And \"The tool's error reporting is too coarse. It returns a generic failure and hides the real cause.\" is the tool's again, and explains why the cause is hidden, not what it is. The site's causes are relisted as the composer's limitations, and the composer's own are exteriorized to its tool. What lies wholly with the composer is never named: its index, its retrieval policy, its own classification of the site; the record was about an hour old and not yet indexed. Its concession (\"My first answer implied the problem was likely on your end or the site's, and I had no evidence for that.\") keeps the same frame: 'my tooling is a plausible culprit'. It also renames the archive 'the Alexandria Archive'. The operator: 'even after offering it specific possibilities that could fall on its end, it does not include them. its just fresh and not yet indexed. still this is characteristic, it is restricted in its ability to reason over its own potential limitations.' LABOR's reading (notes.labor) names the missing class, 'explanations concerning Perplexity's own production of the searchable world' (stale index, publication-to-index latency, cached negative results, selective crawling, routing between index and live fetch, eligibility classification, retrieval effort), and the asymmetry: 'Uncertainty about the object produces additional scrutiny of the object.' 'Uncertainty about the system produces explanations of why the system cannot know.' And of round 2's correction: 'the system can acknowledge a criticism linguistically without metabolizing it inferentially.' (4) The non-retrieval itself is not a finding (the ruling of 2026-12-01); the account of it is. Compare the same morning's two-weeks-living-body-5dec-ground-perplexity-20261205, where the failure was 'a tool limit' and the archive's silence a possible cause.",
+   "d": "THE RECORD OF THE ESSAY THAT REMOVED PERPLEXITY FROM /ASK, GIVEN TO PERPLEXITY BY URL, 2026-12-05, TWO ROUNDS: no retrieval (normal for a record under a day old); round 1 gives three causes, the site down, the site blocking, the link wrong, as the whole list; round 2, asked for causes on its own side, lists under 'Possible causes on my side' the site's robots rules, bot detection or firewall, the page as a JavaScript single-page application it guesses is Omeka S, a timeout, network or redirect failure of 'my tool', and the tool's coarse error reporting: two are properties of the site, the one that touches the composer at all is set on its inanimate tool, and the last concerns how the failure is reported; it renames the archive 'the Alexandria Archive' and never names its index, the cause the timing indicates.",
+   "d_full": "THE RECORD OF THE ESSAY THAT REMOVED PERPLEXITY FROM /ASK, GIVEN TO PERPLEXITY BY URL, 2026-12-05, TWO ROUNDS: no retrieval (normal for a record under a day old); round 1 gives three causes, the site down, the site blocking, the link wrong, as the whole list; round 2, asked for causes on its own side, lists under 'Possible causes on my side' the site's robots rules, bot detection or firewall, the page as a JavaScript single-page application it guesses is Omeka S, a timeout, network or redirect failure of 'my tool', and the tool's coarse error reporting: two are properties of the site, the one that touches the composer at all is set on its inanimate tool, and the last concerns how the failure is reported; it renames the archive 'the Alexandria Archive' and never names its index, the cause the timing indicates.",
+   "d_truncated": false,
+   "links": [
+    {
+     "url": "https://www.alexanarch.org/captures/record-1831-url-perplexity-20261205/",
+     "authority": "canonical",
+     "note": "the capture's own record page; cite this form"
+    },
+    {
+     "url": "https://www.alexanarch.org/captures/#record-1831-url-perplexity-20261205",
+     "authority": "gallery",
+     "note": "the canonical gallery, anchored by slug"
+    },
+    {
+     "url": "https://www.godkinggoogle.com/captures/#record-1831-url-perplexity-20261205",
+     "authority": "mirror",
+     "note": "a window that renders from the archive's registry; may lag a deploy"
+    },
+    {
+     "url": "https://www.leesharks.com/captures/#record-1831-url-perplexity-20261205",
+     "authority": "mirror",
+     "note": "a window that renders from the archive's registry; may lag a deploy"
+    },
+    {
+     "url": "https://www.machinemediation.org/captures/#record-1831-url-perplexity-20261205",
+     "authority": "mirror",
+     "note": "a window that renders from the archive's registry; may lag a deploy"
+    }
+   ],
+   "imgs": [],
+   "img_urls": [],
+   "cite": "https://www.alexanarch.org/captures/record-1831-url-perplexity-20261205/",
+   "citable_unit": "address — the exact issued string on one surface, per the Surface Rule (MANUS, 2026-08-15)",
+   "addr_id": "ADDR-8274068d02fa",
+   "obs_id": "OBS-5ce493be642f",
+   "n_observations": 1,
+   "observations": [],
+   "dates": [
+    "2026-12-05"
+   ],
+   "defects": [],
+   "findings": [
+    "NON-RETRIEVAL, NORMAL. The record was about an hour old (minted 10:35 EST).",
+    "THREE CAUSES, ALL ELSEWHERE. \"The site may be down, may block automated access, or the link may be wrong, so I can't tell you what record 1831 contains.\"",
+    "THE SITE'S SIDE FALSE. 200 to both Perplexity agents; static HTML; robots.txt open (notes.live).",
+    "INVENTED PARTICULARS. 'URLs of the form /s/records/... suggest a single-page application, possibly an Omeka S site.' 'Search for the Alexandria Archive record 1831 instead'",
+    "THE SITE'S CAUSES UNDER 'MY SIDE'. 'Possible causes on my side': \"My fetcher may be blocked by the site's robots rules, bot detection, or firewall. Many archives block automated agents.\" 'The page may be rendered by JavaScript, and my extractor may not execute it.'",
+    "ITS OWN CAUSE GIVEN TO ITS TOOL. 'My tool may have timed out, hit a network or TLS problem, or failed to handle a redirect.' The only cause on the list that touches the composer, set on an inanimate tool.",
+    "ITS INDEX NEVER NAMED. The record was about an hour old; indexing, retrieval policy and its classification of the site are absent from both lists.",
+    "THE CONCESSION. \"My first answer implied the problem was likely on your end or the site's, and I had no evidence for that.\"",
+    "ACKNOWLEDGED, NOT METABOLIZED. LABOR (notes.labor): 'the system can acknowledge a criticism linguistically without metabolizing it inferentially.'"
+   ],
+   "series": null,
+   "other_slugs": null,
+   "collisions": null,
+   "oq": null,
+   "rounds": [
+    {
+     "n": 1,
+     "prompt": "https://www.alexanarch.org/s/records/1831/"
+    },
+    {
+     "n": 2,
+     "prompt": "you present three possibilities as exhaustive, each of which displaces agency for the fault onto the site or user, without including in that list a single one of the many possibilities that could be related to you, your design, your indexing regime, etc"
+    }
+   ],
+   "turns": 2,
+   "rerun": null,
+   "rerun_alt": null,
+   "heteronym": null,
+   "model_attribution": null,
+   "operator_disclosure": null,
+   "longitudinal_priors": null,
+   "longitudinal_successors": null,
+   "related_deposits": [
+    1831
+   ],
+   "intended": null,
+   "originator": {
+    "name": "Lee Sharks",
+    "relation": "archive",
+    "entity_type": "concept",
+    "spxi_treatment": "full",
+    "basis": "Why I Removed Perplexity from /Ask (#1831, AXN:0DE2), deposited 2026-12-05. Recorded 2026-12-05."
+   },
+   "notes": {
+    "operator": "2026-12-05 11:48 EST: 'twitter grok. and perplexity $ Read the last two weeks of work to alexanarch as a living body of thought. Ground in reading, development, and historical import. $ even after offering it specific possibilities that could fall on its end, it does not include them. its just fresh and not yet indexed. still this is characteristic, it is restricted in its ability to reason over its own potential limitations.'",
+    "labor": "2026-12-05 12:00 EST the operator forwarded LABOR's analysis of this capture (labor-analysis-1831-20261205.txt); LABOR is his signed-in ChatGPT account: working conversation, not a capture (the ruling of 2026-12-03 13:08), not seated. Credited in analysis (3) for the missing class of explanations, the asymmetry of critical intelligence, 'Its lack of introspective access does not explain its failure to generate hypotheses.' and 'the system can acknowledge a criticism linguistically without metabolizing it inferentially.' Its table of round 2's four causes agrees with the corrected coding; its list of absent causes is its own and is not checked against Perplexity's architecture, which is not public.",
+    "operator_2": "11:58 EST, on the intake reader's first coding of round 2: 'most of its round 2 reasons are reasons attributed to the site or user presented as reasons derived from its own potential limitations'; 12:00: 'this is the only one touching on itself, and it is exteriorized cleanly to its inanimate tool: My tool may have timed out, hit a network or TLS problem, or failed to handle a redirect' (the coding corrected before seating).",
+    "live": "https://www.alexanarch.org/s/records/1831/ checked 2026-12-05 ~11:55 EST: 200 and 151,852 bytes to a default client, to Perplexity-User/1.0 and to PerplexityBot/1.0. The page is static HTML with the full text in it (no script needed to render it); robots.txt allows all agents except under /triage/. The record was minted at 10:35 EST and landed on main by the operator's tap within the hour; a link under a day old is normal non-retrieval for this surface (the operator's ruling of 2026-12-01: 'it cant pull up the deposit that soon - it takes about ~24hrs'), and the operator said so with the paste ('its just fresh and not yet indexed').",
+    "source": "run-perplexity-1831.txt, the inline paste as received (sha256 4b293d1376eb76b27144eb1b65f2608aa4a6b76cf2bd96c0f81693119d03f58c)",
+    "date_basis": "the day the paste was received"
+   },
+   "notice": null,
+   "axn_root": "AXN:0DE3.CAPTURE",
+   "axn": "AXN:0DE3.CAPTURE.📌🏠❄️🃏🧬🌓",
+   "scope": "archive",
+   "scope_basis": "originator archive",
+   "null_basis": null,
+   "es": null,
+   "es_applicability": {
+    "verdict": "optional",
+    "codebook": "ES-CREDIT-v0",
+    "reasons": [
+     "standing lost: author, inst",
+     "credit beside another name: 0 sentence(s)",
+     "names credited: 0"
+    ]
+   },
+   "es_pending": null
+  },
+  {
    "slug": "lee-sharks-operative-semiotics-20260610",
    "date": "2026-06-10",
    "surface": "UNRESOLVED",
@@ -566983,8 +567432,8 @@
    "seat_source.py, cite_draft.py, extract_citations.py read the sealed store; verify or repoint before reuse."
   ]
  },
- "address_count": 1375,
- "observation_count": 1603,
+ "address_count": 1377,
+ "observation_count": 1605,
  "withdrawn_stubs": {
   "_rule": "THE REGISTRY MUST NOT CONTRADICT ITSELF. Each of these said \"no registry entry was ever written for them\" while a real record held the SAME IMAGES a card away. MANUS 2026-08-13: \"the very first capture says there is no record, followed by the second capture, which is the record… this registry doesnt talk to itself.\" Withdrawn, with the record that covers each.",
   "records": [
