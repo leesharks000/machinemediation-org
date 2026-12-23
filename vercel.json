@@ -10,5 +10,12 @@
         { "key": "Cache-Control", "value": "public, max-age=60" }
       ]
     }
+  ],
+  "redirects": [
+    {"source": "/articles/EA-MMRS-RAW-01.md", "destination": "https://www.alexanarch.org/s/records/1568/", "permanent": true},
+    {"source": "/articles/EA-MMRS-RAW-01", "destination": "https://www.alexanarch.org/s/records/1568/", "permanent": true},
+    {"source": "/articles/EA-MMRS-RAW-01/:p*", "destination": "https://www.alexanarch.org/s/records/1568/", "permanent": true},
+    {"source": "/data/captures/2026-07-25-spxi-analog-attestation-artifact", "destination": "https://www.alexanarch.org/s/axn/081F/", "permanent": true},
+    {"source": "/data/captures/2026-07-25-spxi-analog-attestation-artifact/:p*", "destination": "https://www.alexanarch.org/s/axn/081F/", "permanent": true}
   ]
 }
