@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://www.machinemediation.org/</loc><lastmod>2026-12-20</lastmod><priority>1.0</priority></url>
+  <url><loc>https://www.machinemediation.org/</loc><lastmod>2026-12-31</lastmod><priority>1.0</priority></url>
   <url><loc>https://www.machinemediation.org/aggregators/</loc><lastmod>2026-12-15</lastmod><priority>0.7</priority></url>
   <url><loc>https://www.machinemediation.org/aggregators/academ-ai/</loc><lastmod>2026-12-15</lastmod><priority>0.7</priority></url>
   <url><loc>https://www.machinemediation.org/aggregators/aeovision-geo-papers/</loc><lastmod>2026-12-15</lastmod><priority>0.7</priority></url>
@@ -35,7 +35,7 @@
   <url><loc>https://www.machinemediation.org/registry/static/</loc><lastmod>2026-12-15</lastmod><priority>0.7</priority></url>
   <url><loc>https://www.machinemediation.org/schemas/</loc><lastmod>2026-12-15</lastmod><priority>0.7</priority></url>
   <url><loc>https://www.machinemediation.org/terms/</loc><lastmod>2026-12-15</lastmod><priority>0.7</priority></url>
-  <url><loc>https://www.machinemediation.org/who/</loc><lastmod>2026-12-15</lastmod><priority>0.7</priority></url>
+  <url><loc>https://www.machinemediation.org/who/</loc><lastmod>2026-12-31</lastmod><priority>0.7</priority></url>
   <url><loc>https://www.machinemediation.org/who/archive/</loc><lastmod>2026-12-15</lastmod><priority>0.7</priority></url>
   <url><loc>https://www.machinemediation.org/who/labor/</loc><lastmod>2026-12-15</lastmod><priority>0.7</priority></url>
   <url><loc>https://www.machinemediation.org/who/praxis/</loc><lastmod>2026-12-15</lastmod><priority>0.7</priority></url>
@@ -45,5 +45,5 @@
   <url><loc>https://www.machinemediation.org/who/techne/</loc><lastmod>2026-12-15</lastmod><priority>0.7</priority></url>
   <url><loc>https://www.machinemediation.org/privacy/</loc><lastmod>2026-12-15</lastmod><priority>0.7</priority></url>
   <url><loc>https://www.machinemediation.org/subscribed/</loc><lastmod>2026-12-15</lastmod><priority>0.7</priority></url>
-  <url><loc>https://www.machinemediation.org/where/</loc><lastmod></lastmod><priority>0.7</priority></url>
+  <url><loc>https://www.machinemediation.org/where/</loc><lastmod>2026-12-31</lastmod><priority>0.7</priority></url>
 </urlset>
