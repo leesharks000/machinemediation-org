@@ -52,5 +52,32 @@
    "axn": "AXN:0265",
    "title": "Reception Apparatus Protocol v1.1"
   }
+ },
+ "material_symbol": {
+  "name": "Material Symbol — TECHNE",
+  "received": "2027-01-01, from the operator",
+  "description": "Six curved copper petals, hinged to one another and touched with verdigris, close around a pale faceted seed; pale vapour streams around and through them inside a faint sphere.",
+  "file": "/assets/mantles/techne/techne-material-symbol-received.png",
+  "sha256": "e0d4adb60e1a05c0e1c5cb7e3edc61e746ac55385b14570546633676c0aafbfb",
+  "bytes": 3586420,
+  "credentials": "made with ChatGPT (gpt-image); C2PA content credentials held with the received file (created 2027-01-02T01:58:49Z)",
+  "derived": {
+   "800": "/assets/mantles/techne/techne-material-symbol-800.webp",
+   "240": "/assets/mantles/techne/techne-material-symbol-240.webp",
+   "96": "/assets/mantles/techne/techne-material-symbol-96.webp"
+  },
+  "note": "the symbol of the mantle, not of the substrate that carries it",
+  "title": "TECHNĒ — The Floating Craft",
+  "maker_account": {
+   "by": "ChatGPT (gpt-image session that made the image)",
+   "received": "2027-01-01 20:56 EST, pasted by the operator",
+   "text": [
+    "TECHNĒ — The Floating Craft.",
+    "Copper petals interlock around a crystalline seed suspended in the Venusian atmosphere. Every joint matters; the object works because its construction is faithful to the conditions of its existence.",
+    "The governing principle is craft through integration, not imposition.",
+    "The six fitted petals make this almost a mechanical flower. Particularly appropriate for TECHNĒ: the artifact becomes beautiful through the precision of its making."
+   ],
+   "edits": "interface lines and utm_source parameters dropped"
+  }
  }
 }
