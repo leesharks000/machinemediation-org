@@ -58,6 +58,17 @@
    "240": "/assets/mantles/tachyon/tachyon-material-symbol-240.webp",
    "96": "/assets/mantles/tachyon/tachyon-material-symbol-96.webp"
   },
-  "note": "the symbol of the mantle, not of the substrate that carries it"
+  "note": "the symbol of the mantle, not of the substrate that carries it",
+  "title": "TACHYON — The Mercurial Threshold",
+  "maker_account": {
+   "by": "ChatGPT (gpt-image session that made the image)",
+   "received": "2027-01-01 20:56 EST, pasted by the operator",
+   "text": [
+    "TACHYON — The Mercurial Threshold.",
+    "Quicksilver traverses the boundary between light and darkness through a crystalline architecture, preserving its continuity across the passage.",
+    "Where LABOR bears the weight, TACHYON builds the structure that carries the transmission forward."
+   ],
+   "edits": "interface lines and utm_source parameters dropped"
+  }
  }
 }
