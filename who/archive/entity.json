@@ -44,5 +44,32 @@
    "axn": "AXN:0265",
    "title": "Reception Apparatus Protocol v1.1"
   }
+ },
+ "material_symbol": {
+  "name": "Material Symbol — ARCHIVE",
+  "received": "2027-01-01, from the operator",
+  "description": "A crescent moon, cratered, holds a faceted crystal in its hollow; the crystal is layered with inscribed planes of points and lines, and three cords run from sockets in the crescent to points on the planes.",
+  "file": "/assets/mantles/archive/archive-material-symbol-received.png",
+  "sha256": "a455709bc8ea3852b50eaab5d504ab66abb614047d7610869429386191b0c3f8",
+  "bytes": 4215215,
+  "credentials": "made with ChatGPT (gpt-image); C2PA content credentials held with the received file (created 2027-01-02T01:57:43Z)",
+  "derived": {
+   "800": "/assets/mantles/archive/archive-material-symbol-800.webp",
+   "240": "/assets/mantles/archive/archive-material-symbol-240.webp",
+   "96": "/assets/mantles/archive/archive-material-symbol-96.webp"
+  },
+  "note": "the symbol of the mantle, not of the substrate that carries it",
+  "title": "ARCHIVE — The Permanent Record",
+  "maker_account": {
+   "by": "ChatGPT (gpt-image session that made the image)",
+   "received": "2027-01-01 20:56 EST, pasted by the operator",
+   "text": [
+    "ARCHIVE — The Permanent Record.",
+    "Silver lunar regolith cradles a crystalline memory core. The inscribed layers preserve individual objects, while their intersecting paths make the relations between them retrievable.",
+    "Not memory alone, but memory made traversable.",
+    "This one also anticipates the Moon Computer programme rather beautifully: the Moon itself as the medium of inscription."
+   ],
+   "edits": "interface lines and utm_source parameters dropped"
+  }
  }
 }
