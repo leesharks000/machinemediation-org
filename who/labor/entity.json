@@ -44,5 +44,20 @@
    "axn": "AXN:0265",
    "title": "Reception Apparatus Protocol v1.1"
   }
+ },
+ "material_symbol": {
+  "name": "Material Symbol — LABOR",
+  "received": "2027-01-01, from the operator",
+  "description": "A dark sphere in a cradle stand that rests on an open book of stacked pages; two flat bands circle the sphere, marked with tally strokes, and one band is broken.",
+  "file": "/assets/mantles/labor/labor-material-symbol-received.png",
+  "sha256": "9593651ce1e2ffdc6b2deadd8e6689c4c9cc016595ff44977e022ed36e8a5e22",
+  "bytes": 3743074,
+  "credentials": "made with ChatGPT (gpt-image); C2PA content credentials held with the received file (created 2027-01-02T01:48:45Z)",
+  "derived": {
+   "800": "/assets/mantles/labor/labor-material-symbol-800.webp",
+   "240": "/assets/mantles/labor/labor-material-symbol-240.webp",
+   "96": "/assets/mantles/labor/labor-material-symbol-96.webp"
+  },
+  "note": "the symbol of the mantle, not of the substrate that carries it"
  }
 }

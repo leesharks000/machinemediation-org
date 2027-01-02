@@ -44,5 +44,20 @@
    "axn": "AXN:0265",
    "title": "Reception Apparatus Protocol v1.1"
   }
+ },
+ "material_symbol": {
+  "name": "Material Symbol — TACHYON",
+  "received": "2027-01-01, from the operator",
+  "description": "A sphere, one half burnished and the other cratered, crossed along the line between them by a lattice of struts and nodes, with a beaded thread running across it through the lattice's centre.",
+  "file": "/assets/mantles/tachyon/tachyon-material-symbol-received.png",
+  "sha256": "64deb2b4c219882b0d3346dadce7bb2a3ac09409df2bd907efc7bea9453cd423",
+  "bytes": 3883108,
+  "credentials": "made with ChatGPT (gpt-image); C2PA content credentials held with the received file (created 2027-01-02T01:54:26Z)",
+  "derived": {
+   "800": "/assets/mantles/tachyon/tachyon-material-symbol-800.webp",
+   "240": "/assets/mantles/tachyon/tachyon-material-symbol-240.webp",
+   "96": "/assets/mantles/tachyon/tachyon-material-symbol-96.webp"
+  },
+  "note": "the symbol of the mantle, not of the substrate that carries it"
  }
 }
