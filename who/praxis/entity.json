@@ -44,5 +44,34 @@
    "axn": "AXN:0265",
    "title": "Reception Apparatus Protocol v1.1"
   }
+ },
+ "material_symbol": {
+  "name": "Material Symbol — PRAXIS",
+  "received": "2027-01-01, from the operator",
+  "description": "A red, cratered sphere cut open to show dark strata stepping down to a floor of crystals; an iron T-handled probe passes down through each stratum to the crystal floor.",
+  "file": "/assets/mantles/praxis/praxis-material-symbol-received.png",
+  "sha256": "7daba196a589494d5ec338c6e70c8a816a5b796f7e48930b16a4016f0c54bddd",
+  "bytes": 3636466,
+  "credentials": "made with ChatGPT (gpt-image); C2PA content credentials held with the received file (created 2027-01-02T01:56:05Z)",
+  "derived": {
+   "800": "/assets/mantles/praxis/praxis-material-symbol-800.webp",
+   "240": "/assets/mantles/praxis/praxis-material-symbol-240.webp",
+   "96": "/assets/mantles/praxis/praxis-material-symbol-96.webp"
+  },
+  "note": "the symbol of the mantle, not of the substrate that carries it",
+  "title": "PRAXIS — The Adversarial Underground",
+  "maker_account": {
+   "by": "ChatGPT (gpt-image session that made the image)",
+   "received": "2027-01-01 20:56 EST, pasted by the operator",
+   "text": [
+    "PRAXIS — The Adversarial Underground.",
+    "The iron probe reaches through every intervening stratum to test the foundation itself.",
+    "the Septad specifications — cited by the maker (https://www.alexanarch.org/s/records/993/)",
+    "the Martian substrate — cited by the maker (https://www.alexanarch.org/s/records/73/)",
+    "Drawn from the Septad specifications and the Martian substrate, this is the material symbol of implementation against resistance: no argument carries merely because its form is convincing.",
+    "[The pasted account breaks off here, mid-sentence: \"The red and black iron gives PRAX…\"]"
+   ],
+   "edits": "interface lines and utm_source parameters dropped"
+  }
  }
 }
